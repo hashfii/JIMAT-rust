@@ -1,0 +1,74 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "app/core/text_normalizer.py",
+  "language": "python",
+  "kind": "pyo3",
+  "crate_name": "jimat_text_normalizer",
+  "exports": [
+    {
+      "name": "apply_glossary",
+      "file": "app/core/text_normalizer.py",
+      "line": 141,
+      "params": [
+        {
+          "name": "text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "glossary",
+          "ts_type": "Record<string, string> | undefined",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "normalize_indonesian_tts",
+      "file": "app/core/text_normalizer.py",
+      "line": 225,
+      "params": [
+        {
+          "name": "text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "glossary",
+          "ts_type": "Record<string, string> | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "load_glossary",
+      "file": "app/core/text_normalizer.py",
+      "line": 257,
+      "reason": "kept on request"
+    },
+    {
+      "name": "save_glossary",
+      "file": "app/core/text_normalizer.py",
+      "line": 275,
+      "reason": "kept on request"
+    }
+  ]
+}

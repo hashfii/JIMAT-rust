@@ -1,0 +1,462 @@
+{"fn": "apply_glossary", "args": ["a😀b😀c", {"$undefined": true}], "ok": "a😀b😀c", "post": true}
+{"fn": "apply_glossary", "args": ["ab", {"10": "ns:key.path", "😀": "emoji 👍🏽 mix", "2": "line1\nline2"}], "ok": "ab", "post": true}
+{"fn": "apply_glossary", "args": ["line1\nline2", {"a": ".leading"}], "ok": "line1\nline2", "post": true}
+{"fn": "apply_glossary", "args": [":src/a/b.ts", {}], "ok": ":src/a/b.ts", "post": true}
+{"fn": "apply_glossary", "args": [":", {}], "ok": ":", "post": true}
+{"fn": "apply_glossary", "args": ["straße", {"$undefined": true}], "ok": "straße", "post": true}
+{"fn": "apply_glossary", "args": ["ab", {"nav": "{name} has {count} items"}], "ok": "ab", "post": true}
+{"fn": "apply_glossary", "args": ["a.b.c", {"$undefined": true}], "ok": "a.b.c", "post": true}
+{"fn": "apply_glossary", "args": ["hello world", {"nav": "a:b:ca..b", "😀": "straße"}], "ok": "hello world", "post": true}
+{"fn": "apply_glossary", "args": ["ns:key.path", {"$undefined": true}], "ok": "ns:key.path", "post": true}
+{"fn": "apply_glossary", "args": ["emoji 👍🏽 mix", {}], "ok": "emoji 👍🏽 mix", "post": true}
+{"fn": "apply_glossary", "args": ["Hello World日本語のテキスト", {"$undefined": true}], "ok": "Hello World日本語のテキスト", "post": true}
+{"fn": "apply_glossary", "args": ["line1\nline2ΣΊΣΥΦΟΣ", {"2": "hello world"}], "ok": "line1\nline2ΣΊΣΥΦΟΣ", "post": true}
+{"fn": "apply_glossary", "args": ["é", "x"], "error": "AttributeError: 'str' object has no attribute 'items'", "post": true}
+{"fn": "apply_glossary", "args": ["tab\tseparated", {"a": {"b": "c"}}], "ok": "tab\tseparated", "post": true}
+{"fn": "apply_glossary", "args": ["{name} has {count} itemstrailing.", {"$undefined": true}], "ok": "{name} has {count} itemstrailing.", "post": true}
+{"fn": "apply_glossary", "args": ["é﻿bom", {"ünï": ".leading", "😀": "ünïcödé"}], "ok": "é﻿bom", "post": true}
+{"fn": "apply_glossary", "args": [":", {"$undefined": true}], "ok": ":", "post": true}
+{"fn": "apply_glossary", "args": ["./x/**/*.json", {"$undefined": true}], "ok": "./x/**/*.json", "post": true}
+{"fn": "apply_glossary", "args": ["emoji 👍🏽 mix", {"$undefined": true}], "ok": "emoji 👍🏽 mix", "post": true}
+{"fn": "apply_glossary", "args": ["😀", {"a": ".leading", "home": "  padded  "}], "ok": "😀", "post": true}
+{"fn": "apply_glossary", "args": ["ünïcödé", {"home": "./x/**/*.json", "b": "key_name-1", "2": "key_name-1"}], "ok": "ünïcödé", "post": true}
+{"fn": "apply_glossary", "args": ["İstanbula..b", {"10": "HELLO"}], "ok": "İstanbula..b", "post": true}
+{"fn": "apply_glossary", "args": ["src/a/b.ts{name} has {count} items", {"2": "a:b:c"}], "ok": "src/a/b.ts{name} has {count} items", "post": true}
+{"fn": "apply_glossary", "args": ["helloHello World", {"$undefined": true}], "ok": "helloHello World", "post": true}
+{"fn": "apply_glossary", "args": ["😀", {"$undefined": true}], "ok": "😀", "post": true}
+{"fn": "apply_glossary", "args": ["ans:key.path", {"a": "  padded  ", "😀": "key_name-1"}], "ok": "ans:key.path", "post": true}
+{"fn": "apply_glossary", "args": ["./x/**/*.json", {"home": "a.b.ckey_name-1", "title": "ünïcödé{name} has {count} items"}], "ok": "./x/**/*.json", "post": true}
+{"fn": "apply_glossary", "args": ["src/a/b.tshello world", {}], "ok": "src/a/b.tshello world", "post": true}
+{"fn": "apply_glossary", "args": [".leadinga", {"$undefined": true}], "ok": ".leadinga", "post": true}
+{"fn": "apply_glossary", "args": ["hello world", true], "error": "AttributeError: 'bool' object has no attribute 'items'", "post": true}
+{"fn": "apply_glossary", "args": [":", {"😀": "straßeab", "a": "{name} has {count} items", "2": "key_name-1"}], "ok": ":", "post": true}
+{"fn": "apply_glossary", "args": ["a", {"title": "ΣΊΣΥΦΟΣ:", "b": "a..ba..b", "10": "😀é"}], "ok": "a", "post": true}
+{"fn": "apply_glossary", "args": ["a..b", {"2": "😀", "home": "﻿bom"}], "ok": "a..b", "post": true}
+{"fn": "apply_glossary", "args": ["Hello World", {"ünï": "line1\nline2:"}], "ok": "Hello World", "post": true}
+{"fn": "apply_glossary", "args": ["HELLO", ["a", 1]], "error": "AttributeError: 'list' object has no attribute 'items'", "post": true}
+{"fn": "apply_glossary", "args": ["ünïcödé", {}], "ok": "ünïcödé", "post": true}
+{"fn": "apply_glossary", "args": ["{name} has {count} items", {"a.b": "{name} has {count} itemskey_name-1", "nav": "trailing.", "ünï": "tab\tseparated"}], "ok": "{name} has {count} items", "post": true}
+{"fn": "apply_glossary", "args": ["line1\nline2", {"$undefined": true}], "ok": "line1\nline2", "post": true}
+{"fn": "apply_glossary", "args": ["a", {"$undefined": true}], "ok": "a", "post": true}
+{"fn": "apply_glossary", "args": ["aa..b", {"10": "", "b": "key_name-1"}], "ok": "aa..key_name-1", "post": true}
+{"fn": "apply_glossary", "args": ["a:b:c", {"home": "a.b.c./x/**/*.json"}], "ok": "a:b:c", "post": true}
+{"fn": "apply_glossary", "args": ["﻿bom", {"😀": "hellotab\tseparated", "2": "straße", "b": "hello worldstraße"}], "ok": "﻿bom", "post": true}
+{"fn": "apply_glossary", "args": ["hello", {"$undefined": true}], "ok": "hello", "post": true}
+{"fn": "apply_glossary", "args": ["straßea", {"2": "{name} has {count} items"}], "ok": "straßea", "post": true}
+{"fn": "apply_glossary", "args": ["﻿bom", {"a": "hello world{name} has {count} items", "title": "emoji 👍🏽 mix"}], "ok": "﻿bom", "post": true}
+{"fn": "apply_glossary", "args": ["😀", {"a": {"b": "c"}}], "ok": "😀", "post": true}
+{"fn": "apply_glossary", "args": ["key_name-1", {"$undefined": true}], "ok": "key_name-1", "post": true}
+{"fn": "apply_glossary", "args": ["a:b:cns:key.path", {"$undefined": true}], "ok": "a:b:cns:key.path", "post": true}
+{"fn": "apply_glossary", "args": ["ab", {"ünï": "a..b"}], "ok": "ab", "post": true}
+{"fn": "apply_glossary", "args": ["ns:key.path", {}], "ok": "ns:key.path", "post": true}
+{"fn": "apply_glossary", "args": ["İstanbul", {"home": "./x/**/*.json", "b": "line1\nline2"}], "ok": "İstanbul", "post": true}
+{"fn": "apply_glossary", "args": ["key_name-1", {"😀": "ns:key.path", "10": "日本語のテキスト", "a.b": "HELLO"}], "ok": "key_name-1", "post": true}
+{"fn": "apply_glossary", "args": ["a..b", {}], "ok": "a..b", "post": true}
+{"fn": "apply_glossary", "args": ["Hello Worlda", {"$undefined": true}], "ok": "Hello Worlda", "post": true}
+{"fn": "apply_glossary", "args": ["﻿bom", {"b": "a.b.c", "ünï": "hello", "10": "Hello World"}], "ok": "﻿bom", "post": true}
+{"fn": "apply_glossary", "args": ["日本語のテキスト", {"$undefined": true}], "ok": "日本語のテキスト", "post": true}
+{"fn": "apply_glossary", "args": ["", {"ünï": "hellons:key.path", "nav": "./x/**/*.json", "title": "日本語のテキスト.leading"}], "ok": "", "post": true}
+{"fn": "apply_glossary", "args": ["﻿bom", ["a", 1]], "error": "AttributeError: 'list' object has no attribute 'items'", "post": true}
+{"fn": "apply_glossary", "args": ["ab", {"b": "﻿bom.leading"}], "ok": "ab", "post": true}
+{"fn": "apply_glossary", "args": ["{name} has {count} itemsstraße", {"ünï": "hello world", "b": "ünïcödé", "home": "😀"}], "ok": "{name} has {count} itemsstraße", "post": true}
+{"fn": "apply_glossary", "args": ["hello world", {"nav": "key_name-1emoji 👍🏽 mix", "a": "./x/**/*.json"}], "ok": "hello world", "post": true}
+{"fn": "apply_glossary", "args": ["😀hello", {"😀": "Hello World", "a.b": "a.b.c"}], "ok": "😀hello", "post": true}
+{"fn": "apply_glossary", "args": [":.leading", 0], "ok": ":.leading", "post": true}
+{"fn": "apply_glossary", "args": ["hello world", {"10": "key_name-1", "a.b": "İstanbulhello world"}], "ok": "hello world", "post": true}
+{"fn": "apply_glossary", "args": ["key_name-1src/a/b.ts", {"$undefined": true}], "ok": "key_name-1src/a/b.ts", "post": true}
+{"fn": "apply_glossary", "args": ["abc", {}], "ok": "abc", "post": true}
+{"fn": "apply_glossary", "args": ["HELLO", {"10": "src/a/b.ts", "home": "ab"}], "ok": "HELLO", "post": true}
+{"fn": "apply_glossary", "args": ["abc", []], "ok": "abc", "post": true}
+{"fn": "apply_glossary", "args": ["﻿bom.leading", {"$undefined": true}], "ok": "﻿bom.leading", "post": true}
+{"fn": "apply_glossary", "args": ["a", {"title": ":", "nav": "a:b:c", "😀": "src/a/b.ts"}], "ok": "a", "post": true}
+{"fn": "apply_glossary", "args": ["hello world", {"$undefined": true}], "ok": "hello world", "post": true}
+{"fn": "apply_glossary", "args": ["İstanbul", {"2": "ünïcödé", "10": "ab"}], "ok": "İstanbul", "post": true}
+{"fn": "apply_glossary", "args": ["src/a/b.ts", {"ünï": "{name} has {count} items  padded  "}], "ok": "src/a/b.ts", "post": true}
+{"fn": "apply_glossary", "args": ["a:b:c", "x"], "error": "AttributeError: 'str' object has no attribute 'items'", "post": true}
+{"fn": "apply_glossary", "args": ["line1\nline2", {"a": "emoji 👍🏽 mix.leading"}], "ok": "line1\nline2", "post": true}
+{"fn": "apply_glossary", "args": ["a..b", {"2": "{name} has {count} items", "nav": "a"}], "ok": "a..b", "post": true}
+{"fn": "apply_glossary", "args": ["hello", {"b": "key_name-1", "10": "a..b"}], "ok": "hello", "post": true}
+{"fn": "apply_glossary", "args": ["HELLO  padded  ", {"ünï": "﻿bomstraße"}], "ok": "HELLO  padded  ", "post": true}
+{"fn": "apply_glossary", "args": ["{name} has {count} items", {}], "ok": "{name} has {count} items", "post": true}
+{"fn": "apply_glossary", "args": ["İstanbul", {"$undefined": true}], "ok": "İstanbul", "post": true}
+{"fn": "apply_glossary", "args": ["日本語のテキストns:key.path", {"$undefined": true}], "ok": "日本語のテキストns:key.path", "post": true}
+{"fn": "apply_glossary", "args": ["tab\tseparatedline1\nline2", {"$undefined": true}], "ok": "tab\tseparatedline1\nline2", "post": true}
+{"fn": "apply_glossary", "args": ["hello world", {"b": "./x/**/*.json", "2": "hello world", "10": "hello😀"}], "ok": "hello world", "post": true}
+{"fn": "apply_glossary", "args": ["﻿bomünïcödé", {"ünï": "emoji 👍🏽 mix"}], "ok": "﻿bomünïcödé", "post": true}
+{"fn": "apply_glossary", "args": ["straße", true], "error": "AttributeError: 'bool' object has no attribute 'items'", "post": true}
+{"fn": "apply_glossary", "args": ["emoji 👍🏽 mix", {"😀": "a", "b": "straßehello"}], "ok": "emoji 👍🏽 mix", "post": true}
+{"fn": "apply_glossary", "args": ["", {"nav": "HELLO", "10": "hello", "2": "./x/**/*.json"}], "ok": "", "post": true}
+{"fn": "apply_glossary", "args": ["  padded  ", {}], "ok": "  padded  ", "post": true}
+{"fn": "apply_glossary", "args": ["a", {"home": "{name} has {count} items", "ünï": "abc", "2": "hello world:"}], "ok": "a", "post": true}
+{"fn": "apply_glossary", "args": ["ünïcödé", {"$undefined": true}], "ok": "ünïcödé", "post": true}
+{"fn": "apply_glossary", "args": ["日本語のテキストtrailing.", {"😀": "Hello World", "home": "line1\nline2", "a": "ns:key.path"}], "ok": "日本語のテキストtrailing.", "post": true}
+{"fn": "apply_glossary", "args": ["key_name-1", {"a": "Hello World", "b": "tab\tseparated", "title": "a😀b😀c"}], "ok": "key_name-1", "post": true}
+{"fn": "apply_glossary", "args": ["abcabc", {"b": "a..b", "a.b": "ab", "a": "HELLO"}], "ok": "abcabc", "post": true}
+{"fn": "apply_glossary", "args": ["a.b.cünïcödé", {"$undefined": true}], "ok": "a.b.cünïcödé", "post": true}
+{"fn": "apply_glossary", "args": ["  padded  ", {"title": ".leading", "😀": "trailing.", "a": "﻿bom"}], "ok": "  padded  ", "post": true}
+{"fn": "apply_glossary", "args": ["é", {}], "ok": "é", "post": true}
+{"fn": "apply_glossary", "args": ["Hello World", {"a": "b"}], "ok": "Hello World", "post": true}
+{"fn": "apply_glossary", "args": [".leading", {"home": "{name} has {count} itemsline1\nline2"}], "ok": ".leading", "post": true}
+{"fn": "apply_glossary", "args": ["a.b.c", {"b": "trailing."}], "ok": "a.trailing..c", "post": true}
+{"fn": "apply_glossary", "args": ["hello", {"a": "b"}], "ok": "hello", "post": true}
+{"fn": "apply_glossary", "args": ["😀", {"home": "  padded  "}], "ok": "😀", "post": true}
+{"fn": "apply_glossary", "args": ["  padded  ", {"$undefined": true}], "ok": "  padded  ", "post": true}
+{"fn": "apply_glossary", "args": ["a..b", {"$undefined": true}], "ok": "a..b", "post": true}
+{"fn": "apply_glossary", "args": ["ab", {"😀": "  padded  ", "a": "a..b"}], "ok": "ab", "post": true}
+{"fn": "apply_glossary", "args": ["ΣΊΣΥΦΟΣ", {"$undefined": true}], "ok": "ΣΊΣΥΦΟΣ", "post": true}
+{"fn": "apply_glossary", "args": ["./x/**/*.json", "x"], "error": "AttributeError: 'str' object has no attribute 'items'", "post": true}
+{"fn": "apply_glossary", "args": ["HELLOa..b", {"$undefined": true}], "ok": "HELLOa..b", "post": true}
+{"fn": "apply_glossary", "args": ["a:b:cünïcödé", {"$undefined": true}], "ok": "a:b:cünïcödé", "post": true}
+{"fn": "apply_glossary", "args": ["﻿bom", {"title": "ünïcödé", "😀": ""}], "ok": "﻿bom", "post": true}
+{"fn": "apply_glossary", "args": ["hello", {"title": "éstraße"}], "ok": "hello", "post": true}
+{"fn": "apply_glossary", "args": ["abc", {"$undefined": true}], "ok": "abc", "post": true}
+{"fn": "apply_glossary", "args": ["straße", 0], "ok": "straße", "post": true}
+{"fn": "apply_glossary", "args": ["İstanbul", {"ünï": "a:b:c"}], "ok": "İstanbul", "post": true}
+{"fn": "apply_glossary", "args": ["a:b:c", {"nav": "  padded  ", "title": "a", "😀": "Hello World﻿bom"}], "ok": "a:b:c", "post": true}
+{"fn": "apply_glossary", "args": ["😀", {"title": ".leadingabc", "nav": "  padded  "}], "ok": "😀", "post": true}
+{"fn": "apply_glossary", "args": ["hello world", {"nav": "tab\tseparated"}], "ok": "hello world", "post": true}
+{"fn": "apply_glossary", "args": ["a:b:c", {"$undefined": true}], "ok": "a:b:c", "post": true}
+{"fn": "apply_glossary", "args": ["hello world﻿bom", {"$undefined": true}], "ok": "hello world﻿bom", "post": true}
+{"fn": "apply_glossary", "args": ["  padded  ", {"b": ".leading:", "2": "straße", "ünï": "ab"}], "ok": "  padded  ", "post": true}
+{"fn": "apply_glossary", "args": [":﻿bom", {"$undefined": true}], "ok": ":﻿bom", "post": true}
+{"fn": "apply_glossary", "args": ["  padded  hello", {"$undefined": true}], "ok": "  padded  hello", "post": true}
+{"fn": "apply_glossary", "args": [":straße", {"a": {"b": "c"}}], "ok": ":straße", "post": true}
+{"fn": "apply_glossary", "args": ["src/a/b.ts", {}], "ok": "src/a/b.ts", "post": true}
+{"fn": "apply_glossary", "args": ["é", {"b": "hello", "nav": "日本語のテキスト"}], "ok": "é", "post": true}
+{"fn": "apply_glossary", "args": ["trailing.a", {"$undefined": true}], "ok": "trailing.a", "post": true}
+{"fn": "apply_glossary", "args": ["Hello World", {"home": ".leading"}], "ok": "Hello World", "post": true}
+{"fn": "apply_glossary", "args": ["./x/**/*.json", {"nav": "İstanbul", "ünï": "İstanbul"}], "ok": "./x/**/*.json", "post": true}
+{"fn": "apply_glossary", "args": ["ΣΊΣΥΦΟΣ", {"b": "ns:key.path"}], "ok": "ΣΊΣΥΦΟΣ", "post": true}
+{"fn": "apply_glossary", "args": ["a:b:c", {"b": "hello", "10": "ΣΊΣΥΦΟΣ", "home": "hello world"}], "ok": "a:hello:c", "post": true}
+{"fn": "apply_glossary", "args": ["é", {"$undefined": true}], "ok": "é", "post": true}
+{"fn": "apply_glossary", "args": ["a😀b😀c.leading", {"home": "key_name-1"}], "ok": "a😀b😀c.leading", "post": true}
+{"fn": "apply_glossary", "args": ["éa😀b😀c", {"home": "./x/**/*.json", "a": "ΣΊΣΥΦΟΣ"}], "ok": "éΣΊΣΥΦΟΣ😀b😀c", "post": true}
+{"fn": "apply_glossary", "args": ["line1\nline2", {"ünï": "emoji 👍🏽 mix", "😀": "ünïcödé"}], "ok": "line1\nline2", "post": true}
+{"fn": "apply_glossary", "args": ["{name} has {count} items", {"$undefined": true}], "ok": "{name} has {count} items", "post": true}
+{"fn": "apply_glossary", "args": ["", {"😀": ":"}], "ok": "", "post": true}
+{"fn": "apply_glossary", "args": ["straße", {}], "ok": "straße", "post": true}
+{"fn": "apply_glossary", "args": ["İstanbulstraße", {"ünï": "Hello World", "10": "{name} has {count} items", "a": "ünïcödétab\tseparated"}], "ok": "İstanbulstraße", "post": true}
+{"fn": "apply_glossary", "args": ["straße", {"a": "line1\nline2é", "nav": "ab"}], "ok": "straße", "post": true}
+{"fn": "apply_glossary", "args": ["ab", {"a": "hello world", "2": "é", "title": "﻿bomhello"}], "ok": "ab", "post": true}
+{"fn": "apply_glossary", "args": ["x", "x"], "error": "AttributeError: 'str' object has no attribute 'items'", "post": true}
+{"fn": "apply_glossary", "args": ["ünïcödé", {"a": {"b": "c"}}], "ok": "ünïcödé", "post": true}
+{"fn": "apply_glossary", "args": ["", {"ünï": "ns:key.path", "10": "trailing.", "2": "ns:key.path"}], "ok": "", "post": true}
+{"fn": "apply_glossary", "args": ["Hello Worlda.b.c", {"10": "ΣΊΣΥΦΟΣ", "ünï": "a.b.cstraße"}], "ok": "Hello Worlda.b.c", "post": true}
+{"fn": "apply_glossary", "args": ["日本語のテキストhello world", {"ünï": "﻿boma"}], "ok": "日本語のテキストhello world", "post": true}
+{"fn": "apply_glossary", "args": [".leading", {"$undefined": true}], "ok": ".leading", "post": true}
+{"fn": "apply_glossary", "args": ["straßea", {}], "ok": "straßea", "post": true}
+{"fn": "apply_glossary", "args": ["line1\nline2", {"home": "key_name-1", "😀": ".leading", "10": "{name} has {count} items.leading"}], "ok": "line1\nline2", "post": true}
+{"fn": "apply_glossary", "args": ["ΣΊΣΥΦΟΣ", {"home": "hello", "nav": "é", "😀": "a:b:c"}], "ok": "ΣΊΣΥΦΟΣ", "post": true}
+{"fn": "apply_glossary", "args": ["Hello World", {"$undefined": true}], "ok": "Hello World", "post": true}
+{"fn": "apply_glossary", "args": ["a.b.c", {}], "ok": "a.b.c", "post": true}
+{"fn": "apply_glossary", "args": ["ünïcödé", {"a.b": "hello", "title": "./x/**/*.json", "nav": "src/a/b.ts"}], "ok": "ünïcödé", "post": true}
+{"fn": "apply_glossary", "args": ["a😀b😀c", {"title": ":"}], "ok": "a😀b😀c", "post": true}
+{"fn": "apply_glossary", "args": ["ab", {"$undefined": true}], "ok": "ab", "post": true}
+{"fn": "apply_glossary", "args": ["a", {"2": "😀", "ünï": "tab\tseparated"}], "ok": "a", "post": true}
+{"fn": "apply_glossary", "args": ["a.b.c", {"title": "ünïcödéline1\nline2", "a.b": "é", "ünï": "trailing."}], "ok": "é.c", "post": true}
+{"fn": "apply_glossary", "args": ["trailing.", {"10": "straße", "a.b": "src/a/b.tshello", "b": "a😀b😀c"}], "ok": "trailing.", "post": true}
+{"fn": "apply_glossary", "args": ["src/a/b.ts.leading", {}], "ok": "src/a/b.ts.leading", "post": true}
+{"fn": "apply_glossary", "args": ["Hello World", {"2": "﻿bom", "b": "  padded  "}], "ok": "Hello World", "post": true}
+{"fn": "apply_glossary", "args": ["", {"nav": "straße", "2": "İstanbul"}], "ok": "", "post": true}
+{"fn": "apply_glossary", "args": ["日本語のテキスト", {"2": "line1\nline2", "title": "Hello World"}], "ok": "日本語のテキスト", "post": true}
+{"fn": "apply_glossary", "args": ["{name} has {count} items", {"b": ""}], "ok": "{name} has {count} items", "post": true}
+{"fn": "apply_glossary", "args": ["İstanbul", {"a.b": "  padded  "}], "ok": "İstanbul", "post": true}
+{"fn": "apply_glossary", "args": ["ΣΊΣΥΦΟΣ", {"10": "straße"}], "ok": "ΣΊΣΥΦΟΣ", "post": true}
+{"fn": "apply_glossary", "args": ["Hello World", {"a": {"b": "c"}}], "ok": "Hello World", "post": true}
+{"fn": "apply_glossary", "args": ["emoji 👍🏽 mixa:b:c", {"a": "trailing.", "😀": "日本語のテキスト"}], "ok": "emoji 👍🏽 mixa:b:c", "post": true}
+{"fn": "apply_glossary", "args": ["﻿bom", true], "error": "AttributeError: 'bool' object has no attribute 'items'", "post": true}
+{"fn": "apply_glossary", "args": ["trailing.", {"a": "b"}], "ok": "trailing.", "post": true}
+{"fn": "apply_glossary", "args": ["line1\nline2", {}], "ok": "line1\nline2", "post": true}
+{"fn": "apply_glossary", "args": ["trailing.", {"ünï": "﻿bom"}], "ok": "trailing.", "post": true}
+{"fn": "apply_glossary", "args": ["a", 0], "ok": "a", "post": true}
+{"fn": "apply_glossary", "args": ["key_name-1", {"b": "İstanbul", "10": "emoji 👍🏽 mixİstanbul", "ünï": "éHELLO"}], "ok": "key_name-1", "post": true}
+{"fn": "apply_glossary", "args": ["﻿bomünïcödé", {"a": {"b": "c"}}], "ok": "﻿bomünïcödé", "post": true}
+{"fn": "apply_glossary", "args": ["a..b", {"home": "trailing."}], "ok": "a..b", "post": true}
+{"fn": "apply_glossary", "args": ["tab\tseparated", {"😀": "﻿bomünïcödé", "home": "ΣΊΣΥΦΟΣstraße", "title": "﻿bom"}], "ok": "tab\tseparated", "post": true}
+{"fn": "apply_glossary", "args": ["  padded  straße", {"$undefined": true}], "ok": "  padded  straße", "post": true}
+{"fn": "apply_glossary", "args": ["tab\tseparated", {"$undefined": true}], "ok": "tab\tseparated", "post": true}
+{"fn": "apply_glossary", "args": ["﻿bom", {}], "ok": "﻿bom", "post": true}
+{"fn": "apply_glossary", "args": ["src/a/b.ts", {"$undefined": true}], "ok": "src/a/b.ts", "post": true}
+{"fn": "apply_glossary", "args": ["hello:", {"$undefined": true}], "ok": "hello:", "post": true}
+{"fn": "apply_glossary", "args": ["", {"$undefined": true}], "ok": "", "post": true}
+{"fn": "apply_glossary", "args": ["./x/**/*.jsonns:key.path", {"2": "😀"}], "ok": "./x/**/*.jsonns:key.path", "post": true}
+{"fn": "apply_glossary", "args": ["ab", {"home": "helloa", "10": "", "b": "日本語のテキスト"}], "ok": "ab", "post": true}
+{"fn": "apply_glossary", "args": ["src/a/b.tstrailing.", {}], "ok": "src/a/b.tstrailing.", "post": true}
+{"fn": "apply_glossary", "args": [".leading", {"a": "b"}], "ok": ".leading", "post": true}
+{"fn": "apply_glossary", "args": ["src/a/b.ts", {"😀": "straße"}], "ok": "src/a/b.ts", "post": true}
+{"fn": "apply_glossary", "args": ["HELLO", {"$undefined": true}], "ok": "HELLO", "post": true}
+{"fn": "apply_glossary", "args": ["a", {"home": "line1\nline2"}], "ok": "a", "post": true}
+{"fn": "apply_glossary", "args": ["ΣΊΣΥΦΟΣ", {"b": "﻿bom"}], "ok": "ΣΊΣΥΦΟΣ", "post": true}
+{"fn": "apply_glossary", "args": ["", {"b": "ΣΊΣΥΦΟΣ", "ünï": "😀"}], "ok": "", "post": true}
+{"fn": "apply_glossary", "args": ["./x/**/*.json", {"title": "a.b.c", "a": "key_name-1"}], "ok": "./x/**/*.json", "post": true}
+{"fn": "apply_glossary", "args": ["abc", {"a": {"b": "c"}}], "ok": "abc", "post": true}
+{"fn": "apply_glossary", "args": ["line1\nline2", {"😀": ".leading", "10": "./x/**/*.json", "ünï": "abc"}], "ok": "line1\nline2", "post": true}
+{"fn": "apply_glossary", "args": ["hello", {"title": "src/a/b.ts", "nav": "a..b  padded  "}], "ok": "hello", "post": true}
+{"fn": "apply_glossary", "args": ["emoji 👍🏽 mix", {"nav": "日本語のテキスト", "ünï": "a:b:c", "a.b": "İstanbulünïcödé"}], "ok": "emoji 👍🏽 mix", "post": true}
+{"fn": "apply_glossary", "args": ["İstanbulHello World", {}], "ok": "İstanbulHello World", "post": true}
+{"fn": "apply_glossary", "args": ["a:b:c", {"a": "b"}], "ok": "b:b:c", "post": true}
+{"fn": "apply_glossary", "args": ["a..b", {"😀": "hello😀"}], "ok": "a..b", "post": true}
+{"fn": "apply_glossary", "args": ["a😀b😀c", {"nav": "﻿bom"}], "ok": "a😀b😀c", "post": true}
+{"fn": "apply_glossary", "args": ["key_name-1key_name-1", {"title": "ΣΊΣΥΦΟΣ"}], "ok": "key_name-1key_name-1", "post": true}
+{"fn": "apply_glossary", "args": ["héllo wörld", {"$undefined": true}], "ok": "héllo wörld", "post": true}
+{"fn": "apply_glossary", "args": ["👍🏽 thumbs", {"$undefined": true}], "ok": "👍🏽 thumbs", "post": true}
+{"fn": "apply_glossary", "args": ["日本語", {"$undefined": true}], "ok": "日本語", "post": true}
+{"fn": "apply_glossary", "args": ["ılık ırmak", {"$undefined": true}], "ok": "ılık ırmak", "post": true}
+{"fn": "apply_glossary", "args": ["👨‍👩‍👧 family", {"$undefined": true}], "ok": "👨‍👩‍👧 family", "post": true}
+{"fn": "apply_glossary", "args": ["a b", {"$undefined": true}], "ok": "a b", "post": true}
+{"fn": "apply_glossary", "args": ["a😀b", {"$undefined": true}], "ok": "a😀b", "post": true}
+{"fn": "apply_glossary", "args": ["﻿bom", {"$undefined": true}], "ok": "﻿bom", "post": true}
+{"fn": "apply_glossary", "args": ["a²b x½ y①", {"$undefined": true}], "ok": "a²b x½ y①", "post": true}
+{"fn": "apply_glossary", "args": ["aⅠb Ⅻ", {"$undefined": true}], "ok": "aⅠb Ⅻ", "post": true}
+{"fn": "apply_glossary", "args": ["a𐐀b 𝐀bc", {"$undefined": true}], "ok": "a𐐀b 𝐀bc", "post": true}
+{"fn": "apply_glossary", "args": ["कि ٣٤", {"$undefined": true}], "ok": "कि ٣٤", "post": true}
+{"fn": "apply_glossary", "args": ["Iı İi", {"$undefined": true}], "ok": "Iı İi", "post": true}
+{"fn": "apply_glossary", "args": ["K K k", {"$undefined": true}], "ok": "K K k", "post": true}
+{"fn": "apply_glossary", "args": ["ſ s S", {"$undefined": true}], "ok": "ſ s S", "post": true}
+{"fn": "apply_glossary", "args": ["x‍y 👨‍👩‍👧", {"$undefined": true}], "ok": "x‍y 👨‍👩‍👧", "post": true}
+{"fn": "apply_glossary", "args": ["a b c　d", {"$undefined": true}], "ok": "a b c　d", "post": true}
+{"fn": "apply_glossary", "args": ["١٢٣ ٤٥", {"$undefined": true}], "ok": "١٢٣ ٤٥", "post": true}
+{"fn": "apply_glossary", "args": ["𝟘𝟙 ²³", {"$undefined": true}], "ok": "𝟘𝟙 ²³", "post": true}
+{"fn": "apply_glossary", "args": ["snake_case foo-bar o'neil", {"$undefined": true}], "ok": "snake_case foo-bar o'neil", "post": true}
+{"fn": "apply_glossary", "args": ["ǅungla Ǆ", {"$undefined": true}], "ok": "ǅungla Ǆ", "post": true}
+{"fn": "apply_glossary", "args": ["one\r\ntwo threefour", {"$undefined": true}], "ok": "one\r\ntwo threefour", "post": true}
+{"fn": "apply_glossary", "args": ["café café", {"$undefined": true}], "ok": "café café", "post": true}
+{"fn": "apply_glossary", "args": ["ΣΑΣ σας ς", {"$undefined": true}], "ok": "ΣΑΣ σας ς", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["a.b.c", {"$undefined": true}], "ok": "a.b.c", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["", {"$undefined": true}], "ok": "", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["ns:key.path", {"nav": "ab"}], "ok": "ns:key.path", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["ΣΊΣΥΦΟΣ", []], "ok": "ΣΊΣΥΦΟΣ", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["emoji 👍🏽 mix", {"😀": "./x/**/*.json", "10": "ab", "b": "HELLO"}], "ok": "emoji 👍🏽 mix", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["a..b"], "ok": "a..b", "post": true}
+{"fn": "normalize_indonesian_tts", "args": [":"], "ok": ":", "post": true}
+{"fn": "normalize_indonesian_tts", "args": [":😀", "x"], "error": "AttributeError: 'str' object has no attribute 'items'", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["hello world", []], "ok": "hello world", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["src/a/b.ts"], "ok": "src/a/b.ts", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["abc", {"$undefined": true}], "ok": "abc", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["key_name-1key_name-1"], "ok": "key_name-1key_name-satu", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["hello", {}], "ok": "hello", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["﻿bomline1\nline2"], "ok": "﻿bomline1\nline2", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["{name} has {count} items", {}], "ok": "{name} has {count} items", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["İstanbulstraße", {}], "ok": "İstanbulstraße", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["trailing.", {"title": "a..b", "nav": "a..b"}], "ok": "trailing.", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["trailing.", {"$undefined": true}], "ok": "trailing.", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["aa", {}], "ok": "aa", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["HELLO"], "ok": "HELLO", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["hello"], "ok": "hello", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["tab\tseparated", {"nav": ":ns:key.path", "a": "abc"}], "ok": "tab\tseparated", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["ab", {"b": "::", "nav": "Hello World", "ünï": "line1\nline2"}], "ok": "ab", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["日本語のテキスト"], "ok": "日本語のテキスト", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["abline1\nline2", {}], "ok": "abline1\nline2", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["a😀b😀c", {"2": "src/a/b.ts﻿bom", "a.b": "a", "😀": ".leading"}], "ok": "a😀b😀c", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["src/a/b.ts", {"😀": "ab", "ünï": "key_name-1abc", "2": "﻿bom"}], "ok": "src/a/b.ts", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["a:b:c", null], "ok": "a:b:c", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["src/a/b.tshello world", {"a": {"b": "c"}}], "ok": "src/{'b': 'c'}/b.tshello world", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["hello", {"a": "b"}], "ok": "hello", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["﻿bom{name} has {count} items"], "ok": "﻿bom{name} has {count} items", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["日本語のテキスト", {"$undefined": true}], "ok": "日本語のテキスト", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["", {"ünï": "a:b:c"}], "ok": "", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["Hello World", {}], "ok": "Hello World", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["é", null], "ok": "é", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["./x/**/*.jsontrailing."], "ok": "./x/**/*.jsontrailing.", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["ns:key.path", ["a", 1]], "error": "AttributeError: 'list' object has no attribute 'items'", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["trailing."], "ok": "trailing.", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["ab"], "ok": "ab", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["ünïcödé", {"$undefined": true}], "ok": "ünïcödé", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["ünïcödé", {}], "ok": "ünïcödé", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["a:b:c", {"nav": "日本語のテキストΣΊΣΥΦΟΣ", "home": "abc", "a.b": "a"}], "ok": "a:b:c", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["hello", {"title": "ns:key.path", "2": "a😀b😀c", "a.b": "line1\nline2"}], "ok": "hello", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["emoji 👍🏽 mixΣΊΣΥΦΟΣ", {}], "ok": "emoji 👍🏽 mixΣΊΣΥΦΟΣ", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["😀"], "ok": "😀", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["line1\nline2", {"ünï": "é", "nav": "﻿bom日本語のテキスト"}], "ok": "line1\nline2", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["line1\nline2abc"], "ok": "line1\nline2abc", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["emoji 👍🏽 mix", {}], "ok": "emoji 👍🏽 mix", "post": true}
+{"fn": "normalize_indonesian_tts", "args": [".leading"], "ok": ".leading", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["src/a/b.ts", {"ünï": "key_name-1", "title": "straße", "home": "line1\nline2"}], "ok": "src/a/b.ts", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["key_name-1"], "ok": "key_name-satu", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["ΣΊΣΥΦΟΣ", {"ünï": "key_name-1"}], "ok": "ΣΊΣΥΦΟΣ", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["hello world", {"$undefined": true}], "ok": "hello world", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["./x/**/*.json"], "ok": "./x/**/*.json", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["./x/**/*.json", {"home": "a", "a.b": "日本語のテキストabc"}], "ok": "./x/**/*.json", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["日本語のテキスト", {"a": "trailing.", "home": "key_name-1"}], "ok": "日本語のテキスト", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["ΣΊΣΥΦΟΣ"], "ok": "ΣΊΣΥΦΟΣ", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["./x/**/*.jsontrailing.", {"$undefined": true}], "ok": "./x/**/*.jsontrailing.", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["tab\tseparated"], "ok": "tab\tseparated", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["a😀b😀c"], "ok": "a😀b😀c", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["./x/**/*.jsonline1\nline2", {"nav": "😀"}], "ok": "./x/**/*.jsonline1\nline2", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["İstanbul日本語のテキスト", {"2": "tab\tseparated", "a.b": ".leading"}], "ok": "İstanbul日本語のテキスト", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["trailing.", {}], "ok": "trailing.", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["İstanbul", {}], "ok": "İstanbul", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["a.b.c", {"a": "b"}], "ok": "b.b.c", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["İstanbul", null], "ok": "İstanbul", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["HELLOemoji 👍🏽 mix", {"a": "a"}], "ok": "HELLOemoji 👍🏽 mix", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["İstanbul"], "ok": "İstanbul", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["Hello World", {"2": "ünïcödé", "title": ":"}], "ok": "Hello World", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["emoji 👍🏽 mix", {"title": "a:b:ckey_name-1", "😀": "Hello World"}], "ok": "emoji 👍🏽 mix", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["a"], "ok": "a", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["key_name-1", {"$undefined": true}], "ok": "key_name-satu", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["{name} has {count} items", null], "ok": "{name} has {count} items", "post": true}
+{"fn": "normalize_indonesian_tts", "args": [".leading", {"a": "key_name-1", "b": ":"}], "ok": ".leading", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["é"], "ok": "é", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["line1\nline2", true], "error": "AttributeError: 'bool' object has no attribute 'items'", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["hello world"], "ok": "hello world", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["a😀b😀c", {"$undefined": true}], "ok": "a😀b😀c", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["ΣΊΣΥΦΟΣ", {}], "ok": "ΣΊΣΥΦΟΣ", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["line1\nline2"], "ok": "line1\nline2", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["日本語のテキストHELLO"], "ok": "日本語のテキストHELLO", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["Hello WorldΣΊΣΥΦΟΣ", "x"], "error": "AttributeError: 'str' object has no attribute 'items'", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["aba", {"b": "ab"}], "ok": "aba", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["a..b", {"nav": "{name} has {count} items"}], "ok": "a..b", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["hello worldabc", {"a": "line1\nline2", "nav": "a😀b😀c", "b": "hello"}], "ok": "hello worldabc", "post": true}
+{"fn": "normalize_indonesian_tts", "args": [":", {"$undefined": true}], "ok": ":", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["a", {"b": "trailing.", "nav": "Hello World"}], "ok": "a", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["a😀b😀c", {"a.b": "HELLO", "a": "﻿bom"}], "ok": "﻿bom😀b😀c", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["😀", {"a.b": "ns:key.path"}], "ok": "😀", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["﻿bom", {"10": "./x/**/*.json", "b": "é"}], "ok": "﻿bom", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["src/a/b.ts", ["a", 1]], "error": "AttributeError: 'list' object has no attribute 'items'", "post": true}
+{"fn": "normalize_indonesian_tts", "args": [".leading", {}], "ok": ".leading", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["key_name-1", {}], "ok": "key_name-satu", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["trailing.a..b"], "ok": "trailing.a..b", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["trailing.", {"10": "{name} has {count} items"}], "ok": "trailing.", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["﻿bom"], "ok": "﻿bom", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["a:b:chello world"], "ok": "a:b:chello world", "post": true}
+{"fn": "normalize_indonesian_tts", "args": [""], "ok": "", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["abc", {}], "ok": "abc", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["abc", {"10": "line1\nline2{name} has {count} items"}], "ok": "abc", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["line1\nline2a..b", "x"], "error": "AttributeError: 'str' object has no attribute 'items'", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["ΣΊΣΥΦΟΣ", {"😀": "﻿bom", "2": "  padded  "}], "ok": "ΣΊΣΥΦΟΣ", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["abc"], "ok": "abc", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["ΣΊΣΥΦΟΣ", {"b": "{name} has {count} itemsa"}], "ok": "ΣΊΣΥΦΟΣ", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["日本語のテキスト", {"10": "line1\nline2a", "home": "straße"}], "ok": "日本語のテキスト", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["HELLO", {"title": "a😀b😀c", "😀": ":key_name-1"}], "ok": "HELLO", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["é", {"$undefined": true}], "ok": "é", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["trailing.a:b:c", {"$undefined": true}], "ok": "trailing.a:b:c", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["a:b:c.leading"], "ok": "a:b:c.leading", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["a:b:c.leading", "x"], "error": "AttributeError: 'str' object has no attribute 'items'", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["a..b", {}], "ok": "a..b", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["key_name-1ünïcödé", {"$undefined": true}], "ok": "key_name-1ünïcödé", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["ünïcödé"], "ok": "ünïcödé", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["helloHello World", {}], "ok": "helloHello World", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["﻿bom", {"title": "a:b:chello", "nav": "😀"}], "ok": "﻿bom", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["hello world", {}], "ok": "hello world", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["İstanbula.b.c", {"$undefined": true}], "ok": "İstanbula.b.c", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["tab\tseparated", {"$undefined": true}], "ok": "tab\tseparated", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["line1\nline2a:b:c", {"$undefined": true}], "ok": "line1\nline2a:b:c", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["é", {"a.b": "😀", "a": "./x/**/*.json", "10": "src/a/b.ts"}], "ok": "é", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["ns:key.path", {"😀": "Hello World"}], "ok": "ns:key.path", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["ab", "b"], "error": "AttributeError: 'str' object has no attribute 'items'", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["trailing.", {"b": "ünïcödé"}], "ok": "trailing.", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["ab", {"home": "a:b:c", "nav": "😀"}], "ok": "ab", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["😀", {"a": "a😀b😀c"}], "ok": "😀", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["﻿bomhello world", {"$undefined": true}], "ok": "﻿bomhello world", "post": true}
+{"fn": "normalize_indonesian_tts", "args": [":", {"😀": "ns:key.path", "ünï": ".leadingünïcödé"}], "ok": ":", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["straßetrailing.", {"$undefined": true}], "ok": "straßetrailing.", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["a:b:c  padded  "], "ok": "a:b:c padded", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["src/a/b.ts{name} has {count} items", 0], "ok": "src/a/b.ts{name} has {count} items", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["ns:key.path", {"$undefined": true}], "ok": "ns:key.path", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["a", {"$undefined": true}], "ok": "a", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["hello", true], "error": "AttributeError: 'bool' object has no attribute 'items'", "post": true}
+{"fn": "normalize_indonesian_tts", "args": [".leading", {"$undefined": true}], "ok": ".leading", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["a:b:c", {}], "ok": "a:b:c", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["  padded  ", {"$undefined": true}], "ok": "padded", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["ΣΊΣΥΦΟΣ", {"$undefined": true}], "ok": "ΣΊΣΥΦΟΣ", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["ab", {}], "ok": "ab", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["a:b:ctab\tseparated", {"$undefined": true}], "ok": "a:b:ctab\tseparated", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["😀hello world", {"$undefined": true}], "ok": "😀hello world", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["a..bHello World", {}], "ok": "a..bHello World", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["{name} has {count} items", {"$undefined": true}], "ok": "{name} has {count} items", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["src/a/b.ts", {}], "ok": "src/a/b.ts", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["Hello Worldstraße", 0], "ok": "Hello Worldstraße", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["ünïcödé", {"a.b": "İstanbul", "b": ":", "2": "emoji 👍🏽 mix"}], "ok": "ünïcödé", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["é", {"a": "", "a.b": "ab  padded  "}], "ok": "é", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["hello world", {"a": "b"}], "ok": "hello world", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["line1\nline2", {}], "ok": "line1\nline2", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["straße", {}], "ok": "straße", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["a..b", {"a.b": "😀"}], "ok": "a..b", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["HELLO", {"$undefined": true}], "ok": "HELLO", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["İstanbul", {"$undefined": true}], "ok": "İstanbul", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["HELLO", 0], "ok": "HELLO", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["a:b:c", {"$undefined": true}], "ok": "a:b:c", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["src/a/b.ts", {"$undefined": true}], "ok": "src/a/b.ts", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["./x/**/*.json", {"title": "é"}], "ok": "./x/**/*.json", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["astraße", {"a.b": "{name} has {count} items", "2": "abc"}], "ok": "astraße", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["trailing.é", {"ünï": "ΣΊΣΥΦΟΣ  padded  ", "b": "src/a/b.ts", "home": "ab"}], "ok": "trailing.é", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["src/a/b.tsns:key.path", null], "ok": "src/a/b.tsns:key.path", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["HELLO", {"b": "hello"}], "ok": "HELLO", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["a😀b😀c", {"10": "straße", "2": "  padded  a:b:c", "a": "Hello World"}], "ok": "Hello World😀b😀c", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["straße  padded  "], "ok": "straße padded", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["abc", {"a": "b"}], "ok": "abc", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["hello", {"$undefined": true}], "ok": "hello", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["abc", {"nav": "hello", "title": "ünïcödéa😀b😀c"}], "ok": "abc", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["  padded  ", {"10": "ns:key.pathline1\nline2", "title": "﻿bom", "ünï": "key_name-1  padded  "}], "ok": "padded", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["line1\nline2:"], "ok": "line1\nline2:", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["line1\nline2", {"a.b": "emoji 👍🏽 mix"}], "ok": "line1\nline2", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["İstanbulhello world"], "ok": "İstanbulhello world", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["a..b", {"$undefined": true}], "ok": "a..b", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["abcünïcödé"], "ok": "abcünïcödé", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["日本語のテキスト", {"b": "key_name-1"}], "ok": "日本語のテキスト", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["src/a/b.tsünïcödé"], "ok": "src/a/b.tsünïcödé", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["ΣΊΣΥΦΟΣHello World", 0], "ok": "ΣΊΣΥΦΟΣHello World", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["ab", {"$undefined": true}], "ok": "ab", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["Hello World", {"home": "éHELLO", "b": "ab", "nav": "ab"}], "ok": "Hello World", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["straße", {"nav": "﻿bomemoji 👍🏽 mix"}], "ok": "straße", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["İstanbul{name} has {count} items", {}], "ok": "İstanbul{name} has {count} items", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["", {"a": "hello worldkey_name-1"}], "ok": "", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["a:b:c"], "ok": "a:b:c", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["abc", {"2": "key_name-1"}], "ok": "abc", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["ab", {"nav": "ünïcödéünïcödé", "10": "hello world"}], "ok": "ab", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["aa😀b😀c", {"$undefined": true}], "ok": "aa😀b😀c", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["hello", {"ünï": "aemoji 👍🏽 mix"}], "ok": "hello", "post": true}
+{"fn": "normalize_indonesian_tts", "args": [".leading", {"10": "./x/**/*.jsonhello"}], "ok": ".leading", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["Hello World", {"a": "b"}], "ok": "Hello World", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["﻿bomsrc/a/b.ts", {"10": "Hello World"}], "ok": "﻿bomsrc/a/b.ts", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["a.b.c"], "ok": "a.b.c", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["Hello World"], "ok": "Hello World", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["src/a/b.tsΣΊΣΥΦΟΣ", {"a": {"b": "c"}}], "ok": "src/{'b': 'c'}/b.tsΣΊΣΥΦΟΣ", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["abtab\tseparated"], "ok": "abtab\tseparated", "post": true}
+{"fn": "normalize_indonesian_tts", "args": [":", null], "ok": ":", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["HELLO", ["a", 1]], "error": "AttributeError: 'list' object has no attribute 'items'", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["straße", {"$undefined": true}], "ok": "straße", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["emoji 👍🏽 mix", {"$undefined": true}], "ok": "emoji 👍🏽 mix", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["trailing.key_name-1", null], "ok": "trailing.key_name-satu", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["a😀b😀c", {"a": "İstanbul", "a.b": "trailing.", "😀": "a😀b😀c"}], "ok": "İstanbul😀b😀c", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["İstanbul", 0], "ok": "İstanbul", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["./x/**/*.json", {}], "ok": "./x/**/*.json", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["  padded  "], "ok": "padded", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["héllo wörld", {"$undefined": true}], "ok": "héllo wörld", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["👍🏽 thumbs", {"$undefined": true}], "ok": "👍🏽 thumbs", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["日本語", {"$undefined": true}], "ok": "日本語", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["ılık ırmak", {"$undefined": true}], "ok": "ılık ırmak", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["👨‍👩‍👧 family", {"$undefined": true}], "ok": "👨‍👩‍👧 family", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["a b", {"$undefined": true}], "ok": "a b", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["a😀b", {"$undefined": true}], "ok": "a😀b", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["﻿bom", {"$undefined": true}], "ok": "﻿bom", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["a²b x½ y①", {"$undefined": true}], "ok": "a²b x½ y①", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["aⅠb Ⅻ", {"$undefined": true}], "ok": "aⅠb Ⅻ", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["a𐐀b 𝐀bc", {"$undefined": true}], "ok": "a𐐀b 𝐀bc", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["कि ٣٤", {"$undefined": true}], "ok": "कि tiga puluh empat", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["Iı İi", {"$undefined": true}], "ok": "Iı İi", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["K K k", {"$undefined": true}], "ok": "K K k", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["ſ s S", {"$undefined": true}], "ok": "ſ s S", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["x‍y 👨‍👩‍👧", {"$undefined": true}], "ok": "x‍y 👨‍👩‍👧", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["a b c　d", {"$undefined": true}], "ok": "a b c　d", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["١٢٣ ٤٥", {"$undefined": true}], "ok": "seratus dua puluh tiga empat puluh lima", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["𝟘𝟙 ²³", {"$undefined": true}], "ok": "satu ²³", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["snake_case foo-bar o'neil", {"$undefined": true}], "ok": "snake_case foo-bar o'neil", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["ǅungla Ǆ", {"$undefined": true}], "ok": "ǅungla Ǆ", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["one\r\ntwo threefour", {"$undefined": true}], "ok": "one\r\ntwo threefour", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["café café", {"$undefined": true}], "ok": "café café", "post": true}
+{"fn": "normalize_indonesian_tts", "args": ["ΣΑΣ σας ς", {"$undefined": true}], "ok": "ΣΑΣ σας ς", "post": true}
+{"fn": "apply_glossary", "args": ["Rp 50.000 di Tokyo", {"Tokyo": "To-kyo"}], "ok": "Rp 50.000 di To-kyo", "post": true,"from":{"source":"tests","file":"tests\\test_voxcpm_and_normalizer.py","line":128,"test":"TestVoxCPMAndNormalizer.test_draft_tts_engine_generate_and_sapi_fallback"}}
+{"fn": "apply_glossary", "args": ["Kalimat satu", null], "ok": "Kalimat satu", "post": true,"from":{"source":"tests","file":"tests\\test_voxcpm_and_normalizer.py","line":146,"test":"TestVoxCPMAndNormalizer.test_draft_tts_engine_generate_and_sapi_fallback"}}
+{"fn": "apply_glossary", "args": ["Kalimat dua", null], "ok": "Kalimat dua", "post": true,"from":{"source":"tests","file":"tests\\test_voxcpm_and_normalizer.py","line":146,"test":"TestVoxCPMAndNormalizer.test_draft_tts_engine_generate_and_sapi_fallback"}}
+{"fn": "apply_glossary", "args": ["Dr. Budi punya Rp 50.000 dan $500 yg naik 75% atau 12,5% dari 1945 sampai 2026 di Tokyo.", {"Tokyo": "To-kyo"}], "ok": "Dr. Budi punya Rp 50.000 dan $500 yg naik 75% atau 12,5% dari 1945 sampai 2026 di To-kyo.", "post": true,"from":{"source":"tests","file":"tests\\test_voxcpm_and_normalizer.py","line":34,"test":"TestVoxCPMAndNormalizer.test_normalize_indonesian_tts_and_glossary"}}
+{"fn": "apply_glossary", "args": ["Agen 007 beraksi.", null], "ok": "Agen 007 beraksi.", "post": true,"from":{"source":"tests","file":"tests\\test_voxcpm_and_normalizer.py","line":154,"test":"TestVoxCPMAndNormalizer.test_normalize_leading_zero_codes"}}
+{"fn": "apply_glossary", "args": ["kode 045 tahun 2026", null], "ok": "kode 045 tahun 2026", "post": true,"from":{"source":"tests","file":"tests\\test_voxcpm_and_normalizer.py","line":157,"test":"TestVoxCPMAndNormalizer.test_normalize_leading_zero_codes"}}
+{"fn": "apply_glossary", "args": ["Halo dunia", null], "ok": "Halo dunia", "post": true,"from":{"source":"tests","file":"tests\\test_voxcpm_and_normalizer.py","line":87,"test":"TestVoxCPMAndNormalizer.test_voxcpm_trim_edge_silence_preserves_pauses_in_generate"}}
+{"fn": "normalize_indonesian_tts", "args": ["Rp 50.000 di Tokyo", {"Tokyo": "To-kyo"}], "ok": "lima puluh ribu rupiah di To-kyo", "post": true,"from":{"source":"tests","file":"tests\\test_voxcpm_and_normalizer.py","line":128,"test":"TestVoxCPMAndNormalizer.test_draft_tts_engine_generate_and_sapi_fallback"}}
+{"fn": "normalize_indonesian_tts", "args": ["Kalimat satu", null], "ok": "Kalimat satu", "post": true,"from":{"source":"tests","file":"tests\\test_voxcpm_and_normalizer.py","line":146,"test":"TestVoxCPMAndNormalizer.test_draft_tts_engine_generate_and_sapi_fallback"}}
+{"fn": "normalize_indonesian_tts", "args": ["Kalimat dua", null], "ok": "Kalimat dua", "post": true,"from":{"source":"tests","file":"tests\\test_voxcpm_and_normalizer.py","line":146,"test":"TestVoxCPMAndNormalizer.test_draft_tts_engine_generate_and_sapi_fallback"}}
+{"fn": "normalize_indonesian_tts", "args": ["[PAUSE:1.0] Dr. Budi punya Rp 50.000 dan $500 yg naik 75% atau 12,5% dari 1945 sampai 2026 di Tokyo.", {"Tokyo": "To-kyo"}], "ok": "[PAUSE:1.0] dokter Budi punya lima puluh ribu rupiah dan lima ratus dolar yang naik tujuh puluh lima persen atau dua belas koma lima persen dari seribu sembilan ratus empat puluh lima sampai dua ribu dua puluh enam di To-kyo.", "post": true,"from":{"source":"tests","file":"tests\\test_voxcpm_and_normalizer.py","line":34,"test":"TestVoxCPMAndNormalizer.test_normalize_indonesian_tts_and_glossary"}}
+{"fn": "normalize_indonesian_tts", "args": ["Agen 007 beraksi."], "ok": "Agen nol nol tujuh beraksi.", "post": true,"from":{"source":"tests","file":"tests\\test_voxcpm_and_normalizer.py","line":154,"test":"TestVoxCPMAndNormalizer.test_normalize_leading_zero_codes"}}
+{"fn": "normalize_indonesian_tts", "args": ["kode 045 tahun 2026"], "ok": "kode nol empat lima tahun dua ribu dua puluh enam", "post": true,"from":{"source":"tests","file":"tests\\test_voxcpm_and_normalizer.py","line":157,"test":"TestVoxCPMAndNormalizer.test_normalize_leading_zero_codes"}}
+{"fn": "normalize_indonesian_tts", "args": ["Halo dunia", null], "ok": "Halo dunia", "post": true,"from":{"source":"tests","file":"tests\\test_voxcpm_and_normalizer.py","line":87,"test":"TestVoxCPMAndNormalizer.test_voxcpm_trim_edge_silence_preserves_pauses_in_generate"}}

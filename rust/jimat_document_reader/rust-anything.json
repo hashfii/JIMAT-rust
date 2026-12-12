@@ -1,0 +1,97 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "app/core/document_reader.py",
+  "language": "python",
+  "kind": "pyo3",
+  "crate_name": "jimat_document_reader",
+  "exports": [
+    {
+      "name": "read_plain_bytes",
+      "file": "app/core/document_reader.py",
+      "line": 50,
+      "params": [
+        {
+          "name": "raw_bytes",
+          "ts_type": "pybytes",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "read_plain_text",
+      "file": "app/core/document_reader.py",
+      "line": 67,
+      "reason": "kept on request"
+    },
+    {
+      "name": "read_docx_text",
+      "file": "app/core/document_reader.py",
+      "line": 83,
+      "reason": "kept on request"
+    },
+    {
+      "name": "read_odt_ods_text",
+      "file": "app/core/document_reader.py",
+      "line": 114,
+      "reason": "kept on request"
+    },
+    {
+      "name": "read_xlsx_text",
+      "file": "app/core/document_reader.py",
+      "line": 173,
+      "reason": "kept on request"
+    },
+    {
+      "name": "read_csv_tsv_text",
+      "file": "app/core/document_reader.py",
+      "line": 244,
+      "reason": "kept on request"
+    },
+    {
+      "name": "read_rtf_text",
+      "file": "app/core/document_reader.py",
+      "line": 269,
+      "reason": "kept on request"
+    },
+    {
+      "name": "read_html_text",
+      "file": "app/core/document_reader.py",
+      "line": 443,
+      "reason": "kept on request"
+    },
+    {
+      "name": "read_xml_text",
+      "file": "app/core/document_reader.py",
+      "line": 452,
+      "reason": "kept on request"
+    },
+    {
+      "name": "read_pdf_text",
+      "file": "app/core/document_reader.py",
+      "line": 559,
+      "reason": "kept on request"
+    },
+    {
+      "name": "read_doc_legacy_text",
+      "file": "app/core/document_reader.py",
+      "line": 649,
+      "reason": "kept on request"
+    },
+    {
+      "name": "read_document",
+      "file": "app/core/document_reader.py",
+      "line": 692,
+      "reason": "kept on request"
+    }
+  ]
+}

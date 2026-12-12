@@ -1,0 +1,30 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "app/core/pause_parser.py",
+  "language": "python",
+  "kind": "pyo3",
+  "crate_name": "jimat_pause_parser",
+  "exports": [
+    {
+      "name": "parse_pause_markers",
+      "file": "app/core/pause_parser.py",
+      "line": 5,
+      "params": [
+        {
+          "name": "text",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}

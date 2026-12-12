@@ -1,0 +1,17 @@
+[package]
+name = "jimat-gui"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "jimat-studio"
+path = "src/main.rs"
+
+[dependencies]
+jimat-core = { path = "../jimat-core" }
+gpui = "0.3.0"
+gpui_platform = "0.3.0"
+rfd = "0.18"
+unicode-segmentation = "1.14"
+serde_json = { version = "1", features = ["preserve_order"] }

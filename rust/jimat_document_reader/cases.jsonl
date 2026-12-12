@@ -1,0 +1,204 @@
+{"fn": "read_plain_bytes", "args": [{"$bytes": []}], "ok": "", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [119, 63]}], "ok": "w?", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [171, 171, 182, 107, 198]}], "ok": "««¶kÆ", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [149, 171]}], "ok": "•«", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [170, 18]}], "ok": "ª\u0012", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [98, 59, 90, 179, 240]}], "ok": "b;Z³ð", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [186]}], "ok": "º", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [120, 22]}], "ok": "x\u0016", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [21]}], "ok": "\u0015", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [129]}], "ok": "", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [97, 253, 37, 55]}], "ok": "aý%7", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [235, 131, 205, 54]}], "ok": "ëƒÍ6", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [40]}], "ok": "(", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [83, 249, 8, 145]}], "ok": "Sù\b‘", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [8]}], "ok": "\b", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [212, 244, 20, 127, 94]}], "ok": "Ôô\u0014^", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [70]}], "ok": "F", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [226, 226, 139]}], "ok": "ââ‹", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [117, 210, 235]}], "ok": "uÒë", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [200, 233, 190]}], "ok": "Èé¾", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [243, 223, 201, 185, 125]}], "ok": "óßÉ¹}", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [208, 114, 18, 1]}], "ok": "Ðr\u0012\u0001", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [9]}], "ok": "\t", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [162]}], "ok": "¢", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [204, 19]}], "ok": "Ì\u0013", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [168, 17, 196]}], "ok": "¨\u0011Ä", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [139, 91, 114, 133, 96]}], "ok": "‹[r…`", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [96, 110, 12]}], "ok": "`n\f", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [76, 182, 212, 7]}], "ok": "L¶Ô\u0007", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [67]}], "ok": "C", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [25, 254]}], "ok": "\u0019þ", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [115, 51, 240, 101, 60]}], "ok": "s3ðe<", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [207, 226, 123, 7]}], "ok": "Ïâ{\u0007", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [46, 38, 27, 3]}], "ok": ".&\u001b\u0003", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [210, 154]}], "ok": "Қ", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [48, 100, 187, 108, 97]}], "ok": "0d»la", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [39]}], "ok": "'", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [186, 192]}], "ok": "ºÀ", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [134, 67, 117]}], "ok": "†Cu", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [165, 34]}], "ok": "¥\"", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [54, 0]}], "ok": "6\u0000", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [230, 163, 41]}], "ok": "æ£)", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [194, 28]}], "ok": "Â\u001c", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [188, 94]}], "ok": "¼^", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [137, 192]}], "ok": "‰À", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [56, 48, 112, 41, 165]}], "ok": "80p)¥", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [187, 1, 233, 7]}], "ok": "»\u0001é\u0007", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [22, 207, 72]}], "ok": "\u0016ÏH", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [6, 36]}], "ok": "\u0006$", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [197, 11, 116, 177, 178]}], "ok": "Å\u000bt±²", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [77, 59, 138, 143, 200]}], "ok": "M;È", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [103, 61, 246]}], "ok": "g=ö", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [157, 135, 120]}], "ok": "x", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [53, 194, 114, 73]}], "ok": "5ÂrI", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [14, 45, 149, 246]}], "ok": "\u000e-•ö", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [46, 36, 88]}], "ok": ".$X", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [115]}], "ok": "s", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [176, 207, 195, 171]}], "ok": "°ÏÃ«", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [253, 184, 119, 60, 10]}], "ok": "ý¸w<\n", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [69, 172, 83]}], "ok": "E¬S", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [141, 181]}], "ok": "µ", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [223, 14, 93]}], "ok": "ß\u000e]", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [171]}], "ok": "«", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [180, 39]}], "ok": "´'", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [14, 184, 211]}], "ok": "\u000e¸Ó", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [234, 203, 245, 15, 105]}], "ok": "êËõ\u000fi", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [219, 167, 210, 61, 30]}], "ok": "Û§Ò=\u001e", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [77, 4]}], "ok": "M\u0004", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [6, 98, 194, 197, 14]}], "ok": "\u0006bÂÅ\u000e", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [225, 176, 172]}], "ok": "ᰬ", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [23, 223, 46, 130]}], "ok": "\u0017ß.‚", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [0, 83, 219]}], "ok": "\u0000SÛ", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [81, 115, 137]}], "ok": "Qs‰", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [53, 179]}], "ok": "5³", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [25, 40]}], "ok": "\u0019(", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [184]}], "ok": "¸", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [20, 56, 36]}], "ok": "\u00148$", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [99, 36, 146]}], "ok": "c$’", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [136]}], "ok": "ˆ", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [113, 77, 155, 239, 13]}], "ok": "qM›ï\r", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [224, 197]}], "ok": "àÅ", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [165, 113, 6, 76]}], "ok": "¥q\u0006L", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [229, 233, 230, 115, 173]}], "ok": "åéæs­", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [53, 161, 45, 66]}], "ok": "5¡-B", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [138, 248]}], "ok": "Šø", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [57, 0, 102, 151]}], "ok": "9\u0000f—", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [120, 18, 40, 76]}], "ok": "x\u0012(L", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [49]}], "ok": "1", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [143]}], "ok": "", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [164, 216, 15, 250]}], "ok": "¤Ø\u000fú", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [50]}], "ok": "2", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [248, 160, 193, 241, 247]}], "ok": "ø Áñ÷", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [243]}], "ok": "ó", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [190, 52, 48]}], "ok": "¾40", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [32, 2, 204]}], "ok": " \u0002Ì", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [31, 93]}], "ok": "\u001f]", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [103, 191, 95]}], "ok": "g¿_", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [183, 148, 34, 197]}], "ok": "·”\"Å", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [77, 248, 162, 101, 125]}], "ok": "Mø¢e}", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [7, 110]}], "ok": "\u0007n", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [248, 115]}], "ok": "øs", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [216, 253]}], "ok": "Øý", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [197, 157, 238, 149, 64]}], "ok": "Åî@", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [93, 143, 126, 96]}], "ok": "]~`", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [160, 230, 5]}], "ok": " æ\u0005", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [29, 21, 61, 164]}], "ok": "\u001d\u0015=¤", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [219, 140]}], "ok": "ی", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [98, 211, 59, 241]}], "ok": "bÓ;ñ", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [127, 26, 136, 65]}], "ok": "\u001aˆA", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [36]}], "ok": "$", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [28, 199, 14]}], "ok": "\u001cÇ\u000e", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [89, 171, 94, 111, 239]}], "ok": "Y«^oï", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [233, 76, 171]}], "ok": "éL«", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [198, 128, 36]}], "ok": "ƀ$", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [243, 240]}], "ok": "óð", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [249, 128, 149, 101, 130]}], "ok": "ù€•e‚", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [98, 128]}], "ok": "b€", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [54, 139, 73, 28]}], "ok": "6‹I\u001c", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [169]}], "ok": "©", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [49, 126]}], "ok": "1~", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [19, 105, 14]}], "ok": "\u0013i\u000e", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [198, 14, 91, 158, 60]}], "ok": "Æ\u000e[ž<", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [163]}], "ok": "£", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [204]}], "ok": "Ì", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [57, 77, 162, 177]}], "ok": "9M¢±", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [168, 99, 77, 173]}], "ok": "¨cM­", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [241]}], "ok": "ñ", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [199, 169, 61, 10]}], "ok": "ǩ=\n", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [97, 185]}], "ok": "a¹", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [126, 155, 165, 208]}], "ok": "~›¥Ð", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [99]}], "ok": "c", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [113]}], "ok": "q", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [74, 218]}], "ok": "JÚ", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [252, 121, 92]}], "ok": "üy\\", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [232, 172, 75, 84]}], "ok": "è¬KT", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [113, 236, 193, 156, 199]}], "ok": "qìÁœÇ", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [185, 210, 50, 114]}], "ok": "¹Ò2r", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [209]}], "ok": "Ñ", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [165, 13, 97, 83]}], "ok": "¥\raS", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [151]}], "ok": "—", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [188, 141, 38]}], "ok": "¼&", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [59, 249, 22, 95]}], "ok": ";ù\u0016_", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [156, 112]}], "ok": "œp", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [181, 153]}], "ok": "µ™", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [190, 117, 183, 124, 137]}], "ok": "¾u·|‰", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [181, 66]}], "ok": "µB", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [133, 28, 190]}], "ok": "…\u001c¾", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [126]}], "ok": "~", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [22, 31, 136, 182, 159]}], "ok": "\u0016\u001fˆ¶Ÿ", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [126, 192, 123, 33, 38]}], "ok": "~À{!&", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [105]}], "ok": "i", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [1, 188, 37]}], "ok": "\u0001¼%", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [248, 214, 140]}], "ok": "øÖŒ", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [6, 89, 26]}], "ok": "\u0006Y\u001a", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [95, 48, 91]}], "ok": "_0[", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [92, 102, 181, 170, 136]}], "ok": "\\fµªˆ", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [197, 152, 39, 2]}], "ok": "Ř'\u0002", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [81, 9, 126]}], "ok": "Q\t~", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [135]}], "ok": "‡", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [178, 172, 221, 222, 92]}], "ok": "²¬ÝÞ\\", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [53, 72, 97, 238]}], "ok": "5Haî", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [121]}], "ok": "y", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [202, 217]}], "ok": "ÊÙ", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [63, 1, 4, 188]}], "ok": "?\u0001\u0004¼", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [16, 96]}], "ok": "\u0010`", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [2, 0, 36, 107, 244]}], "ok": "\u0002\u0000$kô", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [255, 142, 237]}], "ok": "ÿŽí", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [247, 96]}], "ok": "÷`", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [106, 65]}], "ok": "jA", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [197, 185, 72, 241]}], "ok": "Å¹Hñ", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [58, 77]}], "ok": ":M", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [184, 59]}], "ok": "¸;", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [203, 211, 18]}], "ok": "ËÓ\u0012", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [196, 2]}], "ok": "Ä\u0002", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [219]}], "ok": "Û", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [230]}], "ok": "æ", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [46, 82]}], "ok": ".R", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [109, 178, 37, 239]}], "ok": "m²%ï", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [165, 146, 153]}], "ok": "¥’™", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [92, 25, 103, 114, 12]}], "ok": "\\\u0019gr\f", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [246, 227, 236, 96]}], "ok": "öãì`", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [65, 160, 56, 224]}], "ok": "A 8à", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [172, 232, 120]}], "ok": "¬èx", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [141, 186]}], "ok": "º", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [215, 206]}], "ok": "×Î", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [4]}], "ok": "\u0004", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [237, 64, 251, 113]}], "ok": "í@ûq", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [89, 234]}], "ok": "Yê", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [231]}], "ok": "ç", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [84, 81, 76]}], "ok": "TQL", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [125, 32]}], "ok": "} ", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [56, 200]}], "ok": "8È", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [180, 205, 89]}], "ok": "´ÍY", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [44, 43, 102, 200]}], "ok": ",+fÈ", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [254]}], "ok": "þ", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [16, 199, 170]}], "ok": "\u0010Ǫ", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [84]}], "ok": "T", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [189, 73, 151, 56, 221]}], "ok": "½I—8Ý", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [173, 127, 227, 96]}], "ok": "­ã`", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [127, 36, 74, 223, 184]}], "ok": "$J߸", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [0]}], "ok": "\u0000", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [0, 1, 255]}], "ok": "\u0000\u0001ÿ", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [104, 101, 108, 108, 111]}], "ok": "hello", "post": true}
+{"fn": "read_plain_bytes", "args": [{"$bytes": [91, 48, 48, 58, 48, 48, 93, 32, 65, 13, 10, 91, 48, 48, 58, 49, 48, 93, 32, 66]}], "ok": "[00:00] A\r\n[00:10] B", "post": true,"from":{"source":"tests","file":"tests\\test_ui_smoke.py","line":241,"test":"TestUISmoke.test_corrupt_manifest_recovery_and_crash_guard_helpers"}}

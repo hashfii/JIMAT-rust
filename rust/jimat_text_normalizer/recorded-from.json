@@ -1,0 +1,62 @@
+{
+  "unit": "app/core/text_normalizer.py",
+  "files": 1,
+  "fingerprint": "53f4ca57ea9c508f",
+  "file_sha256": {
+    "app/core/text_normalizer.py": "41d33bed70039f1caaa6ed69366b1223b818d53a80e93641f88148a88526e666"
+  },
+  "closure": 2,
+  "loosened": {
+    "float_tolerance": null,
+    "ignore_key_order": false,
+    "messages": false,
+    "no_messages": false
+  },
+  "time_zone": {
+    "TZ": null
+  },
+  "locale": {
+    "LC_ALL": null,
+    "LC_CTYPE": null,
+    "LC_MESSAGES": null,
+    "LANG": null
+  },
+  "cases": 462,
+  "cases_hash": "f2a54b0bd8e13c3f",
+  "coverage": {
+    "lines": 219,
+    "reached": 152,
+    "files": [
+      {
+        "file": "app/core/text_normalizer.py",
+        "lines": 219,
+        "reached": 152,
+        "missed": "84, 86, 90, 92, 113-121, 129-138, 166, 173, 177, 184, 207-212, 215-217, 240-247, 264-274, 276-277, 282-287, 289-292"
+      }
+    ]
+  },
+  "generated": 462,
+  "dropped": 0,
+  "inapplicable": 0,
+  "explored": [],
+  "sources": true,
+  "runtime": {
+    "program": "python.exe",
+    "version": "Python 3.12.10"
+  },
+  "invocation": {
+    "args": [
+      "record",
+      "rust/jimat_text_normalizer",
+      "--from-tests",
+      "--",
+      "d:\\Hashfi\\Projects\\TOOLS-YOGA\\JIMAT\\app\\.venv\\Scripts\\python.exe",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests"
+    ],
+    "cwd": "../.."
+  }
+}

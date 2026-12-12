@@ -1,0 +1,216 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "app/core/timestamp_engine.py",
+  "language": "python",
+  "kind": "pyo3",
+  "crate_name": "jimat_timestamp_engine",
+  "exports": [
+    {
+      "name": "clean_narration",
+      "file": "app/core/timestamp_engine.py",
+      "line": 79,
+      "params": [
+        {
+          "name": "text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "parse_timestamp_to_seconds",
+      "file": "app/core/timestamp_engine.py",
+      "line": 99,
+      "params": [
+        {
+          "name": "ts",
+          "ts_type": "string | int | number",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "allow_dot",
+          "ts_type": "boolean",
+          "optional": true,
+          "rest": false,
+          "default": "False"
+        },
+        {
+          "name": "allow_numeric",
+          "ts_type": "boolean",
+          "optional": true,
+          "rest": false,
+          "default": "False"
+        },
+        {
+          "name": "fps",
+          "ts_type": "number",
+          "optional": true,
+          "rest": false,
+          "default": "30.0"
+        }
+      ],
+      "returns": "number | undefined",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "format_seconds",
+      "file": "app/core/timestamp_engine.py",
+      "line": 183,
+      "params": [
+        {
+          "name": "sec",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "normalize_timestamp",
+      "file": "app/core/timestamp_engine.py",
+      "line": 202,
+      "params": [
+        {
+          "name": "ts",
+          "ts_type": "string | int | number",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "allow_dot",
+          "ts_type": "boolean",
+          "optional": true,
+          "rest": false,
+          "default": "False"
+        },
+        {
+          "name": "allow_numeric",
+          "ts_type": "boolean",
+          "optional": true,
+          "rest": false,
+          "default": "False"
+        }
+      ],
+      "returns": "string | undefined",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "extract_from_script",
+      "file": "app/core/timestamp_engine.py",
+      "line": 368,
+      "reason": "kept on request"
+    },
+    {
+      "name": "extract_timestamps_auto",
+      "file": "app/core/timestamp_engine.py",
+      "line": 1048,
+      "reason": "kept on request"
+    },
+    {
+      "name": "extract_from_claude_gpt_text",
+      "file": "app/core/timestamp_engine.py",
+      "line": 1127,
+      "reason": "kept on request"
+    },
+    {
+      "name": "validate_segments",
+      "file": "app/core/timestamp_engine.py",
+      "line": 1140,
+      "reason": "kept on request"
+    },
+    {
+      "name": "auto_fix_segments",
+      "file": "app/core/timestamp_engine.py",
+      "line": 1307,
+      "reason": "kept on request"
+    },
+    {
+      "name": "format_manifest_txt",
+      "file": "app/core/timestamp_engine.py",
+      "line": 1351,
+      "reason": "kept on request"
+    },
+    {
+      "name": "parse_manifest_txt",
+      "file": "app/core/timestamp_engine.py",
+      "line": 1365,
+      "reason": "kept on request"
+    },
+    {
+      "name": "export_segments_srt",
+      "file": "app/core/timestamp_engine.py",
+      "line": 1377,
+      "reason": "kept on request"
+    },
+    {
+      "name": "export_segments_csv",
+      "file": "app/core/timestamp_engine.py",
+      "line": 1403,
+      "reason": "kept on request"
+    },
+    {
+      "name": "save_manifest",
+      "file": "app/core/timestamp_engine.py",
+      "line": 1423,
+      "reason": "kept on request"
+    },
+    {
+      "name": "load_manifest",
+      "file": "app/core/timestamp_engine.py",
+      "line": 1457,
+      "reason": "kept on request"
+    },
+    {
+      "name": "main",
+      "file": "app/core/timestamp_engine.py",
+      "line": 1478,
+      "reason": "kept on request"
+    },
+    {
+      "name": "TimestampSegment",
+      "file": "app/core/timestamp_engine.py",
+      "line": 215,
+      "reason": "class: `@classmethod` method `from_dict`, `@property` method `duration_seconds`, `@property` method `end_seconds`, `@property` method `file_stem`, `@property` method `label`, `@property` method `start_seconds`, `@property` method `word_count`, decorated with `@dataclass`, public class attribute `cut_mode`, public class attribute `editor_note`, public class attribute `enabled`, public class attribute `end`, public class attribute `error`, public class attribute `kind`, public class attribute `output_video`, public class attribute `part_number`, public class attribute `source_line`, public class attribute `start`, public class attribute `status`, public class attribute `text`"
+    },
+    {
+      "name": "ValidationIssue",
+      "file": "app/core/timestamp_engine.py",
+      "line": 297,
+      "reason": "class: decorated with `@dataclass`, public class attribute `code`, public class attribute `message`, public class attribute `part_label`, public class attribute `segment_index`, public class attribute `severity`"
+    },
+    {
+      "name": "ValidationResult",
+      "file": "app/core/timestamp_engine.py",
+      "line": 306,
+      "reason": "class: decorated with `@dataclass`, public class attribute `errors`, public class attribute `is_valid`, public class attribute `summary`, public class attribute `warnings`"
+    },
+    {
+      "name": "ExtractionResult",
+      "file": "app/core/timestamp_engine.py",
+      "line": 314,
+      "reason": "class: decorated with `@dataclass`, public class attribute `detected_format`, public class attribute `outro_text`, public class attribute `segments`, public class attribute `warnings`"
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "app/core/video_cutter.py",
+  "language": "python",
+  "kind": "pyo3",
+  "crate_name": "jimat_video_cutter",
+  "exports": [
+    {
+      "name": "classify_gpu_adapter",
+      "file": "app/core/video_cutter.py",
+      "line": 100,
+      "params": [
+        {
+          "name": "name",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "compat",
+          "ts_type": "string",
+          "optional": true,
+          "rest": false,
+          "default": "\"\""
+        },
+        {
+          "name": "vram_bytes",
+          "ts_type": "int",
+          "optional": true,
+          "rest": false,
+          "default": "0"
+        }
+      ],
+      "returns": "dict | undefined",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "build_video_encode_args",
+      "file": "app/core/video_cutter.py",
+      "line": 620,
+      "params": [
+        {
+          "name": "encoder",
+          "ts_type": "string",
+          "optional": true,
+          "rest": false,
+          "default": "\"libx264\""
+        },
+        {
+          "name": "crf",
+          "ts_type": "int",
+          "optional": true,
+          "rest": false,
+          "default": "23"
+        },
+        {
+          "name": "preset",
+          "ts_type": "string",
+          "optional": true,
+          "rest": false,
+          "default": "\"fast\""
+        },
+        {
+          "name": "threads_per_worker",
+          "ts_type": "int",
+          "optional": true,
+          "rest": false,
+          "default": "0"
+        }
+      ],
+      "returns": "string[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "build_hwaccel_decode_args",
+      "file": "app/core/video_cutter.py",
+      "line": 655,
+      "params": [
+        {
+          "name": "encoder",
+          "ts_type": "string",
+          "optional": true,
+          "rest": false,
+          "default": "\"auto\""
+        },
+        {
+          "name": "enabled",
+          "ts_type": "boolean",
+          "optional": true,
+          "rest": false,
+          "default": "True"
+        }
+      ],
+      "returns": "string[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "find_ffmpeg",
+      "file": "app/core/video_cutter.py",
+      "line": 92,
+      "reason": "kept on request"
+    },
+    {
+      "name": "find_ffprobe",
+      "file": "app/core/video_cutter.py",
+      "line": 96,
+      "reason": "kept on request"
+    },
+    {
+      "name": "detect_gpu_adapters",
+      "file": "app/core/video_cutter.py",
+      "line": 152,
+      "reason": "kept on request"
+    },
+    {
+      "name": "probe_video_info",
+      "file": "app/core/video_cutter.py",
+      "line": 202,
+      "reason": "kept on request"
+    },
+    {
+      "name": "probe_video_duration",
+      "file": "app/core/video_cutter.py",
+      "line": 269,
+      "reason": "kept on request"
+    },
+    {
+      "name": "detect_crop_box",
+      "file": "app/core/video_cutter.py",
+      "line": 279,
+      "reason": "kept on request"
+    },
+    {
+      "name": "extract_frame_thumbnail",
+      "file": "app/core/video_cutter.py",
+      "line": 349,
+      "reason": "kept on request"
+    },
+    {
+      "name": "get_recommended_workers",
+      "file": "app/core/video_cutter.py",
+      "line": 454,
+      "reason": "kept on request"
+    },
+    {
+      "name": "detect_encoder_profile",
+      "file": "app/core/video_cutter.py",
+      "line": 466,
+      "reason": "kept on request"
+    },
+    {
+      "name": "detect_available_encoders",
+      "file": "app/core/video_cutter.py",
+      "line": 604,
+      "reason": "kept on request"
+    },
+    {
+      "name": "resolve_video_encoder",
+      "file": "app/core/video_cutter.py",
+      "line": 609,
+      "reason": "kept on request"
+    },
+    {
+      "name": "build_visual_filter_args",
+      "file": "app/core/video_cutter.py",
+      "line": 667,
+      "reason": "kept on request"
+    },
+    {
+      "name": "compute_autofit_take_skip",
+      "file": "app/core/video_cutter.py",
+      "line": 712,
+      "reason": "kept on request"
+    },
+    {
+      "name": "compute_310_chunks",
+      "file": "app/core/video_cutter.py",
+      "line": 766,
+      "reason": "kept on request"
+    },
+    {
+      "name": "build_cut_plan",
+      "file": "app/core/video_cutter.py",
+      "line": 786,
+      "reason": "kept on request"
+    },
+    {
+      "name": "cut_segment",
+      "file": "app/core/video_cutter.py",
+      "line": 1065,
+      "reason": "kept on request"
+    },
+    {
+      "name": "cut_all_segments",
+      "file": "app/core/video_cutter.py",
+      "line": 1285,
+      "reason": "kept on request"
+    },
+    {
+      "name": "main",
+      "file": "app/core/video_cutter.py",
+      "line": 1371,
+      "reason": "kept on request"
+    }
+  ]
+}

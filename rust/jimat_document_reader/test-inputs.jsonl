@@ -1,0 +1,1 @@
+{"fn": "read_plain_bytes", "args": [{"$bytes": [91, 48, 48, 58, 48, 48, 93, 32, 65, 13, 10, 91, 48, 48, 58, 49, 48, 93, 32, 66]}], "from": {"source": "tests", "file": "tests\\test_ui_smoke.py", "line": 241, "test": "TestUISmoke.test_corrupt_manifest_recovery_and_crash_guard_helpers"}}

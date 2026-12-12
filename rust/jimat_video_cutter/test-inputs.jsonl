@@ -1,0 +1,7 @@
+{"fn": "build_hwaccel_decode_args", "args": ["libx264", true], "from": {"source": "tests", "file": "tests\\test_video_cutter.py", "line": 138, "test": "TestVideoCutter.test_ffmpeg_crop_thumbnail_and_cut_segment_e2e"}}
+{"fn": "build_video_encode_args", "args": ["h264_amf", 23, "fast"], "from": {"source": "tests", "file": "app\\ui\\widgets\\video_tab.py", "line": 54}}
+{"fn": "build_video_encode_args", "args": ["libx264", 23, "fast", 0], "from": {"source": "tests", "file": "tests\\test_video_cutter.py", "line": 138, "test": "TestVideoCutter.test_ffmpeg_crop_thumbnail_and_cut_segment_e2e"}}
+{"fn": "classify_gpu_adapter", "args": ["AMD Radeon RX 6600", "Advanced Micro Devices, Inc.", 4293918720], "from": {"source": "tests", "file": "app\\ui\\widgets\\video_tab.py", "line": 54}}
+{"fn": "classify_gpu_adapter", "args": ["NVIDIA GeForce RTX 4060"], "from": {"source": "tests", "file": "tests\\test_video_cutter.py", "line": 63, "test": "TestVideoCutter.test_classify_gpu_adapter_and_encoder_profile_tiers"}}
+{"fn": "classify_gpu_adapter", "args": ["Intel(R) UHD Graphics 630"], "from": {"source": "tests", "file": "tests\\test_video_cutter.py", "line": 67, "test": "TestVideoCutter.test_classify_gpu_adapter_and_encoder_profile_tiers"}}
+{"fn": "classify_gpu_adapter", "args": ["Microsoft Basic Render Driver"], "from": {"source": "tests", "file": "tests\\test_video_cutter.py", "line": 71, "test": "TestVideoCutter.test_classify_gpu_adapter_and_encoder_profile_tiers"}}

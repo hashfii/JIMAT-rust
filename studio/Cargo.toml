@@ -1,0 +1,8 @@
+[workspace]
+members = ["crates/jimat-core", "crates/jimat-gui"]
+resolver = "3"
+
+[workspace.package]
+version = "4.7.0"
+edition = "2024"
+license = "MIT"

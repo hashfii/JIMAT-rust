@@ -1,0 +1,728 @@
+{"fn": "classify_gpu_adapter", "args": ["ünïcödé", {"$undefined": true}, 1], "ok": {"name": "ünïcödé", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["b", "ab"], "ok": {"name": "b", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["HELLO", "ELL", 9223372036854775807], "ok": {"name": "HELLO", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": {"$int": "9223372036854775807"}}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["a:b:ctab\tseparated", "ns:key.path.leading", 9223372036854775807], "ok": {"name": "a:b:ctab\tseparated", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": {"$int": "9223372036854775807"}}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["ELLO", "HELLO", {"$undefined": true}], "ok": {"name": "ELLO", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["a..b", "", 7], "ok": {"name": "a..b", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 7}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["emoji 👍🏽 mix", "é", -2147483648], "ok": {"name": "emoji 👍🏽 mix", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": -2147483648}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["emoji 👍🏽 mix", "  padded  ", 255], "ok": {"name": "emoji 👍🏽 mix", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 255}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["a..b", "a", {"$undefined": true}], "ok": {"name": "a..b", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["ΣΊΣΥΦΟΣ", "ünïcödé", 100], "ok": {"name": "ΣΊΣΥΦΟΣ", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 100}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["ns:key.path", "hello world"], "ok": {"name": "ns:key.path", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["﻿bom", {"$undefined": true}, 0], "ok": {"name": "﻿bom", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["aße", "straße", -1], "ok": {"name": "aße", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": -1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["", {"$undefined": true}, 255], "ok": null, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["C", "src/a/b.ts", -100], "ok": {"name": "C", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": -100}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["日本語のテキスト", "﻿bom", -2147483648], "ok": {"name": "日本語のテキスト", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": -2147483648}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["./x/**/*.json", "ns:key.path", -2147483648], "ok": {"name": "./x/**/*.json", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": -2147483648}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["{name} has {count} items", {"$undefined": true}, 2147483647], "ok": {"name": "{name} has {count} items", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 2147483647}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["tab\tseparated", {"$undefined": true}, 0], "ok": {"name": "tab\tseparated", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["﻿bomé", {"$undefined": true}, {"$undefined": true}], "ok": {"name": "﻿bomé", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["İstanbul日本語のテキスト", {"$undefined": true}, 2147483647], "ok": {"name": "İstanbul日本語のテキスト", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 2147483647}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["﻿bom", "{name} has {count} items", 2147483647], "ok": {"name": "﻿bom", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 2147483647}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["本語のテキスト", "日本語のテキスト", 7], "ok": {"name": "本語のテキスト", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 7}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["A:B:", "a:b:c"], "ok": {"name": "A:B:", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["abc", "ΣΊΣΥΦΟΣ", -1], "ok": {"name": "abc", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": -1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": [".leading", {"$undefined": true}, -2147483648], "ok": {"name": ".leading", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": -2147483648}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["straße", "a", 2147483647], "ok": {"name": "straße", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 2147483647}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["key_name-1", "straßea", 9223372036854775807], "ok": {"name": "key_name-1", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": {"$int": "9223372036854775807"}}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["emoji 👍🏽 mix", {"$undefined": true}], "ok": {"name": "emoji 👍🏽 mix", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["Hello Worldé", {"$undefined": true}, {"$undefined": true}], "ok": {"name": "Hello Worldé", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": [".leading", {"$undefined": true}, {"$undefined": true}], "ok": {"name": ".leading", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["😀", "😀"], "ok": {"name": "😀", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": [".leading", {"$undefined": true}, -1], "ok": {"name": ".leading", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": -1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["HELLO", "Hello World", -1], "ok": {"name": "HELLO", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": -1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["ünïcödé", "a"], "ok": {"name": "ünïcödé", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["ünïcödé﻿bom"], "ok": {"name": "ünïcödé﻿bom", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["a", "A", 0], "ok": {"name": "a", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["ab", {"$undefined": true}, -100], "ok": {"name": "ab", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": -100}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["line1\nline2HELLO", {"$undefined": true}, 1], "ok": {"name": "line1\nline2HELLO", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["key_name-1emoji 👍🏽 mix", {"$undefined": true}, 2], "ok": {"name": "key_name-1emoji 👍🏽 mix", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 2}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["HELLO", ":", 0], "ok": {"name": "HELLO", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["HELLO", "ns:key.path", 100], "ok": {"name": "HELLO", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 100}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["./x/**/*.json", {"$undefined": true}, -100], "ok": {"name": "./x/**/*.json", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": -100}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["é", "", 255], "ok": {"name": "é", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 255}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["ΣΊΣΥΦΟΣ", "./x/**/*.jsonabc", -100], "ok": {"name": "ΣΊΣΥΦΟΣ", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": -100}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["straße", "ünïcödé", -1], "ok": {"name": "straße", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": -1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["a..b", {"$undefined": true}, 7], "ok": {"name": "a..b", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 7}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["é", "ΣΊΣΥΦΟΣ", 2147483647], "ok": {"name": "é", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 2147483647}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["hello world", {"$undefined": true}, 42], "ok": {"name": "hello world", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 42}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["", "abc", 1], "ok": null, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["Hello World", {"$undefined": true}, 42], "ok": {"name": "Hello World", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 42}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["helloa..b"], "ok": {"name": "helloa..b", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["ns:key.path", {"$undefined": true}, 0], "ok": {"name": "ns:key.path", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["hello", {"$undefined": true}, 1], "ok": {"name": "hello", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["straße", {"$undefined": true}, 9223372036854775807], "ok": {"name": "straße", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": {"$int": "9223372036854775807"}}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["hello world", "a:b:c", {"$undefined": true}], "ok": {"name": "hello world", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["ab", "é", {"$undefined": true}], "ok": {"name": "ab", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["{name} has {count} itemssrc/a/b.ts", "./x/**/*.jsona..b", 2147483647], "ok": {"name": "{name} has {count} itemssrc/a/b.ts", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 2147483647}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["d", "hellohello world", 1], "ok": {"name": "d", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["a:b:c", "src/a/b.ts", {"$undefined": true}], "ok": {"name": "a:b:c", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["a:b:c", "a😀b😀c", 9223372036854775807], "ok": {"name": "a:b:c", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": {"$int": "9223372036854775807"}}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["abc", "é"], "ok": {"name": "abc", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["ababc", {"$undefined": true}, 0], "ok": {"name": "ababc", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["a.b.c", "😀", 2147483647], "ok": {"name": "a.b.c", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 2147483647}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["﻿bom", "a.b.c", 42], "ok": {"name": "﻿bom", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 42}, "post": true}
+{"fn": "classify_gpu_adapter", "args": [":", "a.b.c", 1], "ok": {"name": ":", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["abc", {"$undefined": true}, 9223372036854775807], "ok": {"name": "abc", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": {"$int": "9223372036854775807"}}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["src/a/b.ts", {"$undefined": true}, 9223372036854775807], "ok": {"name": "src/a/b.ts", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": {"$int": "9223372036854775807"}}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["ns:key.path", "trailing.﻿bom", 42], "ok": {"name": "ns:key.path", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 42}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["src/a/b.ts", {"$undefined": true}, 1], "ok": {"name": "src/a/b.ts", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["日本語のテキスト", "src/a/b.ts", -100], "ok": {"name": "日本語のテキスト", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": -100}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["﻿bom", {"$undefined": true}, 2147483647], "ok": {"name": "﻿bom", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 2147483647}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["Hello World", "hello", 42], "ok": {"name": "Hello World", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 42}, "post": true}
+{"fn": "classify_gpu_adapter", "args": [".le", ".leading", 9223372036854775807], "ok": {"name": ".le", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": {"$int": "9223372036854775807"}}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["éé", {"$undefined": true}, 100], "ok": {"name": "éé", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 100}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["é./x/**/*.json", {"$undefined": true}, 255], "ok": {"name": "é./x/**/*.json", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 255}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["😀", "hello", 100], "ok": {"name": "😀", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 100}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["İstanbul", "emoji 👍🏽 mixünïcödé", {"$undefined": true}], "ok": {"name": "İstanbul", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["a.b.c", "﻿bom", -100], "ok": {"name": "a.b.c", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": -100}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["ns:key.patha..b", {"$undefined": true}, 42], "ok": {"name": "ns:key.patha..b", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 42}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["O", "HELLO", -1], "ok": {"name": "O", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": -1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["ünïcödé", "key_name-1"], "ok": {"name": "ünïcödé", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["rld:", "Hello World:"], "ok": {"name": "rld:", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["İstanbul", "nbu", 9223372036854775807], "ok": {"name": "İstanbul", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": {"$int": "9223372036854775807"}}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["helloΣΊΣΥΦΟΣ", "ΣΊΣΥΦΟΣ", -1], "ok": {"name": "helloΣΊΣΥΦΟΣ", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": -1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["TRA", "étrailing.", {"$undefined": true}], "ok": {"name": "TRA", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["😀", "  padded  tab\tseparated", -100], "ok": {"name": "😀", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": -100}, "post": true}
+{"fn": "classify_gpu_adapter", "args": [".leading{name} has {count} items", "hello", {"$undefined": true}], "ok": {"name": ".leading{name} has {count} items", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["emoji 👍🏽 mix", "  padded  ", 2147483647], "ok": {"name": "emoji 👍🏽 mix", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 2147483647}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["me", "./x/**/*.jsonkey_name-1"], "ok": {"name": "me", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["a:b:c", ".leading", 2], "ok": {"name": "a:b:c", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 2}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["key_name-1", {"$undefined": true}, 0], "ok": {"name": "key_name-1", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["line1\nline2", "😀ab", 255], "ok": {"name": "line1\nline2", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 255}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["", "﻿bom", 1], "ok": null, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["aba😀b😀c", "abc", -2147483648], "ok": {"name": "aba😀b😀c", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": -2147483648}, "post": true}
+{"fn": "classify_gpu_adapter", "args": [".leading﻿bom", "İstanbul", 1], "ok": {"name": ".leading﻿bom", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["a.b.c", "a..b  padded  ", 2], "ok": {"name": "a.b.c", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 2}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["ns:key.path", {"$undefined": true}, 2], "ok": {"name": "ns:key.path", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 2}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["́", "é", 100], "ok": {"name": "́", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 100}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["a:b:c", "{name} has {count} items"], "ok": {"name": "a:b:c", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": [".leading", {"$undefined": true}, -100], "ok": {"name": ".leading", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": -100}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["é", "ünïcödé", 42], "ok": {"name": "é", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 42}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["ße", "straße", 2147483647], "ok": {"name": "ße", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 2147483647}, "post": true}
+{"fn": "classify_gpu_adapter", "args": [".bab", "a..babc"], "ok": {"name": ".bab", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["{name} has {count} itemsemoji 👍🏽 mix", {"$undefined": true}, 0], "ok": {"name": "{name} has {count} itemsemoji 👍🏽 mix", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["./x/**/*.json", "./x/**/*.json", {"$undefined": true}], "ok": {"name": "./x/**/*.json", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["hello", "hell"], "ok": {"name": "hello", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["İstanbul", {"$undefined": true}, 42], "ok": {"name": "İstanbul", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 42}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["{name} has {count} items", {"$undefined": true}, 9223372036854775807], "ok": {"name": "{name} has {count} items", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": {"$int": "9223372036854775807"}}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["c", "a:b:c", -1], "ok": {"name": "c", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": -1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["abctrailing.", "日本語のテキストa😀b😀c", 7], "ok": {"name": "abctrailing.", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 7}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["İstanbul", "hello", 1], "ok": {"name": "İstanbul", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["a😀b😀c", "c", {"$undefined": true}], "ok": {"name": "a😀b😀c", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["emoji 👍🏽 mix", "IX", -1], "ok": {"name": "emoji 👍🏽 mix", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": -1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["a", "emoji 👍🏽 mix", {"$undefined": true}], "ok": {"name": "a", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["a😀b😀c", {"$undefined": true}, 2], "ok": {"name": "a😀b😀c", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 2}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["  padded  ", "DDE", 2147483647], "ok": {"name": "padded", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 2147483647}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["{name} has {count} itemsHELLO", "./x/**/*.json", 9223372036854775807], "ok": {"name": "{name} has {count} itemsHELLO", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": {"$int": "9223372036854775807"}}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["/**/*.js", "./x/**/*.json", 0], "ok": {"name": "/**/*.js", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["src/a/b.ts", "﻿bom", -2147483648], "ok": {"name": "src/a/b.ts", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": -2147483648}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["a.b.c./x/**/*.json", {"$undefined": true}, 255], "ok": {"name": "a.b.c./x/**/*.json", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 255}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["ス", "Hello World日本語のテキスト", 2], "ok": {"name": "ス", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 2}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["HELLO:", "hello worldkey_name-1"], "ok": {"name": "HELLO:", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["{name} has {count} items", "abc"], "ok": {"name": "{name} has {count} items", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["😀", "😀key_name-1", 0], "ok": {"name": "😀", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["a.b.c", {"$undefined": true}, 255], "ok": {"name": "a.b.c", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 255}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["key_name-1", "HELLO", 2], "ok": {"name": "key_name-1", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 2}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["A", "aabc", {"$undefined": true}], "ok": {"name": "A", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["é", "", 0], "ok": {"name": "é", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["tab\tseparated", {"$undefined": true}], "ok": {"name": "tab\tseparated", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["ΣΊΣΥΦΟΣ", {"$undefined": true}, 42], "ok": {"name": "ΣΊΣΥΦΟΣ", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 42}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["tab\tseparatedünïcödé", {"$undefined": true}, 2], "ok": {"name": "tab\tseparatedünïcödé", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 2}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["straße", "{name} has {count} items", {"$undefined": true}], "ok": {"name": "straße", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["straße", "tab\tseparated", 100], "ok": {"name": "straße", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 100}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["a.b.c", "{name} has {count} items", 100], "ok": {"name": "a.b.c", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 100}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["emoji 👍🏽 mix", {"$undefined": true}, 0], "ok": {"name": "emoji 👍🏽 mix", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["straße", {"$undefined": true}, 0], "ok": {"name": "straße", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["helloİstanbul", {"$undefined": true}, 7], "ok": {"name": "helloİstanbul", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 7}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["😀", "abc"], "ok": {"name": "😀", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["l", ".leading", -2147483648], "ok": {"name": "l", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": -2147483648}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["l", "hello world", 42], "ok": {"name": "l", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 42}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["{name} has {count} itemskey_name-1", "line1\nline2", 42], "ok": {"name": "{name} has {count} itemskey_name-1", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 42}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["Hello WorldHELLO", {"$undefined": true}, -100], "ok": {"name": "Hello WorldHELLO", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": -100}, "post": true}
+{"fn": "classify_gpu_adapter", "args": [".", "a..b", 2147483647], "ok": {"name": ".", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 2147483647}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["ïcöd", "ünïcödé", 255], "ok": {"name": "ïcöd", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 255}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["hello", "Hello World", 2147483647], "ok": {"name": "hello", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 2147483647}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["a:b:ctrailing.", "key_name-1", 0], "ok": {"name": "a:b:ctrailing.", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["tab\tseparated", {"$undefined": true}, 1], "ok": {"name": "tab\tseparated", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": [":", "./x/**/*.jsonns:key.path", 9223372036854775807], "ok": {"name": ":", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": {"$int": "9223372036854775807"}}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["trailing.", {"$undefined": true}, -1], "ok": {"name": "trailing.", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": -1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["日本語のテキスト", "テ", -100], "ok": {"name": "日本語のテキスト", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": -100}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["a😀b😀c", {"$undefined": true}, 1], "ok": {"name": "a😀b😀c", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["WORL", "hello world", 7], "ok": {"name": "WORL", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 7}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["a.", "a..b", 1], "ok": {"name": "a.", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["aab", ":", 1], "ok": {"name": "aab", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["abc", {"$undefined": true}], "ok": {"name": "abc", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": [""], "ok": null, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["ab", {"$undefined": true}, 0], "ok": {"name": "ab", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["hello", "hello world", -2147483648], "ok": {"name": "hello", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": -2147483648}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["emoji 👍🏽 mix", "日本語のテキスト", 255], "ok": {"name": "emoji 👍🏽 mix", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 255}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["Hello World", "日本語のテキスト", 42], "ok": {"name": "Hello World", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 42}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["日本語のテキスト", "a:b:c", 7], "ok": {"name": "日本語のテキスト", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 7}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["x/**/*", "emoji 👍🏽 mix./x/**/*.json", -100], "ok": {"name": "x/**/*", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": -100}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["./x/**/*.json", "trailing.", -2147483648], "ok": {"name": "./x/**/*.json", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": -2147483648}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["a.b.c", "src/a/b.ts", 9223372036854775807], "ok": {"name": "a.b.c", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": {"$int": "9223372036854775807"}}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["a😀b😀c", {"$undefined": true}, 42], "ok": {"name": "a😀b😀c", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 42}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["日本語のテキスト", "Hello World", 2147483647], "ok": {"name": "日本語のテキスト", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 2147483647}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["﻿bom", {"$undefined": true}, 2], "ok": {"name": "﻿bom", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 2}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["s:", "{name} has {count} items:", 1], "ok": {"name": "s:", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["日本語のテキストline1\nline2", "E1\n", {"$undefined": true}], "ok": {"name": "日本語のテキストline1\nline2", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["hello world", "orl", 2], "ok": {"name": "hello world", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 2}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["ünïcödé", "Hello World", -2147483648], "ok": {"name": "ünïcödé", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": -2147483648}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["a", "A", -100], "ok": {"name": "a", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": -100}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["line1\nline2", "ünïcödé", 1], "ok": {"name": "line1\nline2", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["😀ΣΊΣΥΦΟΣ", "trailing.", 0], "ok": {"name": "😀ΣΊΣΥΦΟΣ", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["a..b", "a"], "ok": {"name": "a..b", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["HELLO", {"$undefined": true}, 100], "ok": {"name": "HELLO", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 100}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["İstanbul", "HELLO", 9223372036854775807], "ok": {"name": "İstanbul", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": {"$int": "9223372036854775807"}}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["ünïcödé", {"$undefined": true}, 0], "ok": {"name": "ünïcödé", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["a", "src/a/b.ts", 2], "ok": {"name": "a", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 2}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["a", "a", -2147483648], "ok": {"name": "a", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": -2147483648}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["./x/**/*.jsonline1\nline2", "ünïcödé", {"$undefined": true}], "ok": {"name": "./x/**/*.jsonline1\nline2", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["éa😀b😀c", {"$undefined": true}, -1], "ok": {"name": "éa😀b😀c", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": -1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["́", "é", 2], "ok": {"name": "́", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 2}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["  padded  ", {"$undefined": true}, 42], "ok": {"name": "padded", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 42}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["﻿bom"], "ok": {"name": "﻿bom", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["ΣΊΣΥΦΟΣ", {"$undefined": true}, 100], "ok": {"name": "ΣΊΣΥΦΟΣ", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 100}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["straße", "line1\nline2"], "ok": {"name": "straße", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["Hello World", {"$undefined": true}, -100], "ok": {"name": "Hello World", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": -100}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["hello world", {"$undefined": true}, {"$undefined": true}], "ok": {"name": "hello world", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["a..b", "  padded  "], "ok": {"name": "a..b", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["trailing.", "İstanbul", 7], "ok": {"name": "trailing.", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 7}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["straße"], "ok": {"name": "straße", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["﻿bom", "日本語のテキスト"], "ok": {"name": "﻿bom", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["ünïcödé日本語のテキスト", "  padded  ", 7], "ok": {"name": "ünïcödé日本語のテキスト", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 7}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["a..b", "Hello World", 255], "ok": {"name": "a..b", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 255}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["😀", "😀", {"$undefined": true}], "ok": {"name": "😀", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["emoji 👍🏽 mix", "hello", 255], "ok": {"name": "emoji 👍🏽 mix", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 255}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["key_name-1", "emoji 👍🏽 mix", {"$undefined": true}], "ok": {"name": "key_name-1", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["日本語のテキスト", {"$undefined": true}, {"$undefined": true}], "ok": {"name": "日本語のテキスト", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["héllo wörld", {"$undefined": true}, 1], "ok": {"name": "héllo wörld", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["👍🏽 thumbs", {"$undefined": true}, 1], "ok": {"name": "👍🏽 thumbs", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["日本語", {"$undefined": true}, 1], "ok": {"name": "日本語", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["", {"$undefined": true}, 1], "ok": null, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["é", {"$undefined": true}, 1], "ok": {"name": "é", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["İstanbul", {"$undefined": true}, 1], "ok": {"name": "İstanbul", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["straße", {"$undefined": true}, 1], "ok": {"name": "straße", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["ılık ırmak", {"$undefined": true}, 1], "ok": {"name": "ılık ırmak", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["👨‍👩‍👧 family", {"$undefined": true}, 1], "ok": {"name": "👨‍👩‍👧 family", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["a b", {"$undefined": true}, 1], "ok": {"name": "a b", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["ΣΊΣΥΦΟΣ", {"$undefined": true}, 1], "ok": {"name": "ΣΊΣΥΦΟΣ", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["a😀b", {"$undefined": true}, 1], "ok": {"name": "a😀b", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["﻿bom", {"$undefined": true}, 1], "ok": {"name": "﻿bom", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["a²b x½ y①", {"$undefined": true}, 1], "ok": {"name": "a²b x½ y①", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["aⅠb Ⅻ", {"$undefined": true}, 1], "ok": {"name": "aⅠb Ⅻ", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["a𐐀b 𝐀bc", {"$undefined": true}, 1], "ok": {"name": "a𐐀b 𝐀bc", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["कि ٣٤", {"$undefined": true}, 1], "ok": {"name": "कि ٣٤", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["Iı İi", {"$undefined": true}, 1], "ok": {"name": "Iı İi", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["K K k", {"$undefined": true}, 1], "ok": {"name": "K K k", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["ſ s S", {"$undefined": true}, 1], "ok": {"name": "ſ s S", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["x‍y 👨‍👩‍👧", {"$undefined": true}, 1], "ok": {"name": "x‍y 👨‍👩‍👧", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["a b c　d", {"$undefined": true}, 1], "ok": {"name": "a b c　d", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["١٢٣ ٤٥", {"$undefined": true}, 1], "ok": {"name": "١٢٣ ٤٥", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["𝟘𝟙 ²³", {"$undefined": true}, 1], "ok": {"name": "𝟘𝟙 ²³", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["snake_case foo-bar o'neil", {"$undefined": true}, 1], "ok": {"name": "snake_case foo-bar o'neil", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["ǅungla Ǆ", {"$undefined": true}, 1], "ok": {"name": "ǅungla Ǆ", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["one\r\ntwo threefour", {"$undefined": true}, 1], "ok": {"name": "one\r\ntwo threefour", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["café café", {"$undefined": true}, 1], "ok": {"name": "café café", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["ΣΑΣ σας ς", {"$undefined": true}, 1], "ok": {"name": "ΣΑΣ σας ς", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["ünïcödé", "héllo wörld", 1], "ok": {"name": "ünïcödé", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["ünïcödé", "👍🏽 thumbs", 1], "ok": {"name": "ünïcödé", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["ünïcödé", "日本語", 1], "ok": {"name": "ünïcödé", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["ünïcödé", "", 1], "ok": {"name": "ünïcödé", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["ünïcödé", "é", 1], "ok": {"name": "ünïcödé", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["ünïcödé", "İstanbul", 1], "ok": {"name": "ünïcödé", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["ünïcödé", "straße", 1], "ok": {"name": "ünïcödé", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["ünïcödé", "ılık ırmak", 1], "ok": {"name": "ünïcödé", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["ünïcödé", "👨‍👩‍👧 family", 1], "ok": {"name": "ünïcödé", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["ünïcödé", "a b", 1], "ok": {"name": "ünïcödé", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["ünïcödé", "ΣΊΣΥΦΟΣ", 1], "ok": {"name": "ünïcödé", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["ünïcödé", "a😀b", 1], "ok": {"name": "ünïcödé", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["ünïcödé", "﻿bom", 1], "ok": {"name": "ünïcödé", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["ünïcödé", "a²b x½ y①", 1], "ok": {"name": "ünïcödé", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["ünïcödé", "aⅠb Ⅻ", 1], "ok": {"name": "ünïcödé", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["ünïcödé", "a𐐀b 𝐀bc", 1], "ok": {"name": "ünïcödé", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["ünïcödé", "कि ٣٤", 1], "ok": {"name": "ünïcödé", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["ünïcödé", {"$undefined": true}, {"$undefined": true}], "ok": {"name": "ünïcödé", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 0}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["ünïcödé", {"$undefined": true}, -7], "ok": {"name": "ünïcödé", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": -7}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["ünïcödé", {"$undefined": true}, -1], "ok": {"name": "ünïcödé", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": -1}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["ünïcödé", {"$undefined": true}, 2147483648], "ok": {"name": "ünïcödé", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": 2147483648}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["ünïcödé", {"$undefined": true}, -2147483649], "ok": {"name": "ünïcödé", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": -2147483649}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["ünïcödé", {"$undefined": true}, 9007199254740993], "ok": {"name": "ünïcödé", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": {"$int": "9007199254740993"}}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["ünïcödé", {"$undefined": true}, 9223372036854775807], "ok": {"name": "ünïcödé", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": {"$int": "9223372036854775807"}}, "post": true}
+{"fn": "classify_gpu_adapter", "args": ["ünïcödé", {"$undefined": true}, -9223372036854775808], "ok": {"name": "ünïcödé", "vendor": "other", "tier": 3, "tier_label": "Lainnya", "encoder": "libx264", "vram_bytes": {"$int": "-9223372036854775808"}}, "post": true}
+{"fn": "build_video_encode_args", "args": ["a", 100, "hello worldHELLO", 2147483647], "ok": ["-c:v", "libx264", "-preset", "hello worldhello", "-crf", "100", "-pix_fmt", "yuv420p", "-threads", "2147483647"], "post": true}
+{"fn": "build_video_encode_args", "args": [{"$undefined": true}, 9223372036854775807, "a", 42], "ok": ["-c:v", "libx264", "-preset", "a", "-crf", "9223372036854775807", "-pix_fmt", "yuv420p", "-threads", "42"], "post": true}
+{"fn": "build_video_encode_args", "args": [{"$undefined": true}, 2147483647, {"$undefined": true}, -2147483648], "ok": ["-c:v", "libx264", "-preset", "fast", "-crf", "2147483647", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["a  padded  ", 2147483647, "  pa", 100], "ok": ["-c:v", "libx264", "-preset", "  pa", "-crf", "2147483647", "-pix_fmt", "yuv420p", "-threads", "100"], "post": true}
+{"fn": "build_video_encode_args", "args": ["😀", -2147483648, {"$undefined": true}, 42], "ok": ["-c:v", "libx264", "-preset", "fast", "-crf", "-2147483648", "-pix_fmt", "yuv420p", "-threads", "42"], "post": true}
+{"fn": "build_video_encode_args", "args": ["a..b", -2147483648, "a..b", 0], "ok": ["-c:v", "libx264", "-preset", "a..b", "-crf", "-2147483648", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["trailing.", 7, {"$undefined": true}, 100], "ok": ["-c:v", "libx264", "-preset", "fast", "-crf", "7", "-pix_fmt", "yuv420p", "-threads", "100"], "post": true}
+{"fn": "build_video_encode_args", "args": ["tab\tseparated", 2147483647], "ok": ["-c:v", "libx264", "-preset", "fast", "-crf", "2147483647", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["key_name-1{name} has {count} items", 2147483647, ".leading", -100], "ok": ["-c:v", "libx264", "-preset", ".leading", "-crf", "2147483647", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["ab", 1, "b", -1], "ok": ["-c:v", "libx264", "-preset", "b", "-crf", "1", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["😀", 100, "{name} has {count} items", 42], "ok": ["-c:v", "libx264", "-preset", "{name} has {count} items", "-crf", "100", "-pix_fmt", "yuv420p", "-threads", "42"], "post": true}
+{"fn": "build_video_encode_args", "args": ["éHELLO", 42, "  padded  ", 42], "ok": ["-c:v", "libx264", "-preset", "  padded  ", "-crf", "42", "-pix_fmt", "yuv420p", "-threads", "42"], "post": true}
+{"fn": "build_video_encode_args", "args": ["key_name-1", -2147483648, "src/a/b.ts", 9223372036854775807], "ok": ["-c:v", "libx264", "-preset", "src/a/b.ts", "-crf", "-2147483648", "-pix_fmt", "yuv420p", "-threads", "9223372036854775807"], "post": true}
+{"fn": "build_video_encode_args", "args": ["{name} has {count} items", -1, "./x/**/*.json", 255], "ok": ["-c:v", "libx264", "-preset", "./x/**/*.json", "-crf", "-1", "-pix_fmt", "yuv420p", "-threads", "255"], "post": true}
+{"fn": "build_video_encode_args", "args": ["İstanbulsrc/a/b.ts", {"$undefined": true}, "a", 100], "error": "TypeError: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'", "post": true}
+{"fn": "build_video_encode_args", "args": [{"$undefined": true}, 1, "😀hello world", 1], "ok": ["-c:v", "libx264", "-preset", "😀hello world", "-crf", "1", "-pix_fmt", "yuv420p", "-threads", "1"], "post": true}
+{"fn": "build_video_encode_args", "args": [".leading", 2147483647, "a.b.cabc", 1], "ok": ["-c:v", "libx264", "-preset", "a.b.cabc", "-crf", "2147483647", "-pix_fmt", "yuv420p", "-threads", "1"], "post": true}
+{"fn": "build_video_encode_args", "args": ["日本語のテキスト", -100, "{name} has {count} itemsİstanbul", 2], "ok": ["-c:v", "libx264", "-preset", "{name} has {count} itemsi̇stanbul", "-crf", "-100", "-pix_fmt", "yuv420p", "-threads", "2"], "post": true}
+{"fn": "build_video_encode_args", "args": ["Hello World", 255, "line1\nline2", 100], "ok": ["-c:v", "libx264", "-preset", "line1\nline2", "-crf", "255", "-pix_fmt", "yuv420p", "-threads", "100"], "post": true}
+{"fn": "build_video_encode_args", "args": ["a😀b😀c", 9223372036854775807, "straßetab\tseparated", {"$undefined": true}], "ok": ["-c:v", "libx264", "-preset", "straßetab\tseparated", "-crf", "9223372036854775807", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["hello world", -100, "HELLO", 2], "ok": ["-c:v", "libx264", "-preset", "hello", "-crf", "-100", "-pix_fmt", "yuv420p", "-threads", "2"], "post": true}
+{"fn": "build_video_encode_args", "args": ["HELLOhello world", -100, "İstanbul", {"$undefined": true}], "ok": ["-c:v", "libx264", "-preset", "i̇stanbul", "-crf", "-100", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["a.b.cHello World", -1, "a😀b😀chello"], "ok": ["-c:v", "libx264", "-preset", "a😀b😀chello", "-crf", "-1", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["é", {"$undefined": true}, "hello world", 7], "error": "TypeError: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'", "post": true}
+{"fn": "build_video_encode_args", "args": [{"$undefined": true}, {"$undefined": true}, "./x/**/*.jsonabc", 0], "error": "TypeError: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'", "post": true}
+{"fn": "build_video_encode_args", "args": ["İstanbul", {"$undefined": true}, "ΣΊΣΥΦΟΣ"], "error": "TypeError: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'", "post": true}
+{"fn": "build_video_encode_args", "args": [" {co", -100, "{name} has {count} items", {"$undefined": true}], "ok": ["-c:v", "libx264", "-preset", "{name} has {count} items", "-crf", "-100", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": [{"$undefined": true}, 7, ""], "ok": ["-c:v", "libx264", "-preset", "fast", "-crf", "7", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["", {"$undefined": true}, "é", -100], "error": "TypeError: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'", "post": true}
+{"fn": "build_video_encode_args", "args": [{"$undefined": true}, 255, "hello world", 9223372036854775807], "ok": ["-c:v", "libx264", "-preset", "hello world", "-crf", "255", "-pix_fmt", "yuv420p", "-threads", "9223372036854775807"], "post": true}
+{"fn": "build_video_encode_args", "args": ["ns:key.path", 100, "EY", 100], "ok": ["-c:v", "libx264", "-preset", "ey", "-crf", "100", "-pix_fmt", "yuv420p", "-threads", "100"], "post": true}
+{"fn": "build_video_encode_args", "args": ["hello", -100, ":", 255], "ok": ["-c:v", "libx264", "-preset", ":", "-crf", "-100", "-pix_fmt", "yuv420p", "-threads", "255"], "post": true}
+{"fn": "build_video_encode_args", "args": ["line1\nline2", 2147483647, "tab\tseparatedünïcödé", {"$undefined": true}], "ok": ["-c:v", "libx264", "-preset", "tab\tseparatedünïcödé", "-crf", "2147483647", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["a😀b😀c", 9223372036854775807, "ünïcödé"], "ok": ["-c:v", "libx264", "-preset", "ünïcödé", "-crf", "9223372036854775807", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": [{"$undefined": true}, 255, {"$undefined": true}, 2147483647], "ok": ["-c:v", "libx264", "-preset", "fast", "-crf", "255", "-pix_fmt", "yuv420p", "-threads", "2147483647"], "post": true}
+{"fn": "build_video_encode_args", "args": ["é", 2, "HELLO", 2147483647], "ok": ["-c:v", "libx264", "-preset", "hello", "-crf", "2", "-pix_fmt", "yuv420p", "-threads", "2147483647"], "post": true}
+{"fn": "build_video_encode_args", "args": ["trailing.", {"$undefined": true}, "./x/**/*.json"], "error": "TypeError: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'", "post": true}
+{"fn": "build_video_encode_args", "args": [{"$undefined": true}, 2147483647, "src/a/b.ts", -1], "ok": ["-c:v", "libx264", "-preset", "src/a/b.ts", "-crf", "2147483647", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["emoji 👍🏽 mix", 9223372036854775807, "HELLOa😀b😀c", 7], "ok": ["-c:v", "libx264", "-preset", "helloa😀b😀c", "-crf", "9223372036854775807", "-pix_fmt", "yuv420p", "-threads", "7"], "post": true}
+{"fn": "build_video_encode_args", "args": ["HELLOa", 9223372036854775807, "﻿bom", 7], "ok": ["-c:v", "libx264", "-preset", "﻿bom", "-crf", "9223372036854775807", "-pix_fmt", "yuv420p", "-threads", "7"], "post": true}
+{"fn": "build_video_encode_args", "args": ["日本語のテキスト", 100, "ünïcödéabc", 9223372036854775807], "ok": ["-c:v", "libx264", "-preset", "ünïcödéabc", "-crf", "100", "-pix_fmt", "yuv420p", "-threads", "9223372036854775807"], "post": true}
+{"fn": "build_video_encode_args", "args": ["emoji 👍🏽 mix", -100], "ok": ["-c:v", "libx264", "-preset", "fast", "-crf", "-100", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["  padded  ", 2, "ünïcödé", 0], "ok": ["-c:v", "libx264", "-preset", "ünïcödé", "-crf", "2", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["straße", 2, "{name} has {count} items", 42], "ok": ["-c:v", "libx264", "-preset", "{name} has {count} items", "-crf", "2", "-pix_fmt", "yuv420p", "-threads", "42"], "post": true}
+{"fn": "build_video_encode_args", "args": ["  padded  ", -100, "😀", 100], "ok": ["-c:v", "libx264", "-preset", "😀", "-crf", "-100", "-pix_fmt", "yuv420p", "-threads", "100"], "post": true}
+{"fn": "build_video_encode_args", "args": [{"$undefined": true}, {"$undefined": true}, "./x/**/*.json", 9223372036854775807], "error": "TypeError: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'", "post": true}
+{"fn": "build_video_encode_args", "args": ["a", 100, "A", 0], "ok": ["-c:v", "libx264", "-preset", "a", "-crf", "100", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["HELLO", -1, "日本語のテキスト", 2], "ok": ["-c:v", "libx264", "-preset", "日本語のテキスト", "-crf", "-1", "-pix_fmt", "yuv420p", "-threads", "2"], "post": true}
+{"fn": "build_video_encode_args", "args": [{"$undefined": true}, {"$undefined": true}, "İstanbul", 2147483647], "error": "TypeError: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'", "post": true}
+{"fn": "build_video_encode_args", "args": ["  padded  a..b", 42, "line1\nline2", 100], "ok": ["-c:v", "libx264", "-preset", "line1\nline2", "-crf", "42", "-pix_fmt", "yuv420p", "-threads", "100"], "post": true}
+{"fn": "build_video_encode_args", "args": ["İstanbul", -100, "{name} has {count} items", 0], "ok": ["-c:v", "libx264", "-preset", "{name} has {count} items", "-crf", "-100", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["😀", 7, {"$undefined": true}, -2147483648], "ok": ["-c:v", "libx264", "-preset", "fast", "-crf", "7", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["straße", 42], "ok": ["-c:v", "libx264", "-preset", "fast", "-crf", "42", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": [{"$undefined": true}, 2147483647, {"$undefined": true}], "ok": ["-c:v", "libx264", "-preset", "fast", "-crf", "2147483647", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["é", 2147483647, "line1\nline2﻿bom", 255], "ok": ["-c:v", "libx264", "-preset", "line1\nline2﻿bom", "-crf", "2147483647", "-pix_fmt", "yuv420p", "-threads", "255"], "post": true}
+{"fn": "build_video_encode_args", "args": ["a:b:chello world", {"$undefined": true}, "  padded  ", -1], "error": "TypeError: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'", "post": true}
+{"fn": "build_video_encode_args", "args": ["abcns:key.path", 9223372036854775807, "a:b:c"], "ok": ["-c:v", "libx264", "-preset", "a:b:c", "-crf", "9223372036854775807", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["ab", 42, {"$undefined": true}, 9223372036854775807], "ok": ["-c:v", "libx264", "-preset", "fast", "-crf", "42", "-pix_fmt", "yuv420p", "-threads", "9223372036854775807"], "post": true}
+{"fn": "build_video_encode_args", "args": ["😀", {"$undefined": true}, "😀", 255], "error": "TypeError: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'", "post": true}
+{"fn": "build_video_encode_args", "args": [{"$undefined": true}, 9223372036854775807], "ok": ["-c:v", "libx264", "-preset", "fast", "-crf", "9223372036854775807", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["a", -1, "line1\nline2", 2147483647], "ok": ["-c:v", "libx264", "-preset", "line1\nline2", "-crf", "-1", "-pix_fmt", "yuv420p", "-threads", "2147483647"], "post": true}
+{"fn": "build_video_encode_args", "args": ["abc", 255], "ok": ["-c:v", "libx264", "-preset", "fast", "-crf", "255", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": [{"$undefined": true}, -2147483648, "ab", -2147483648], "ok": ["-c:v", "libx264", "-preset", "ab", "-crf", "-2147483648", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["a😀b😀c", 7, "😀", {"$undefined": true}], "ok": ["-c:v", "libx264", "-preset", "😀", "-crf", "7", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["😀日本語のテキスト", {"$undefined": true}, "a", -100], "error": "TypeError: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'", "post": true}
+{"fn": "build_video_encode_args", "args": ["hello world", {"$undefined": true}, "ünïcödéa:b:c", 0], "error": "TypeError: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'", "post": true}
+{"fn": "build_video_encode_args", "args": ["EADING", 255, "  padded  .leading", {"$undefined": true}], "ok": ["-c:v", "libx264", "-preset", "  padded  .leading", "-crf", "255", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["src/a/b.ts", 9223372036854775807, "ΣΊΣΥΦΟΣ", -100], "ok": ["-c:v", "libx264", "-preset", "σίσυφος", "-crf", "9223372036854775807", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["ab", 100, "a😀b😀c", -1], "ok": ["-c:v", "libx264", "-preset", "a😀b😀c", "-crf", "100", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["Hello World", 1, "hello world"], "ok": ["-c:v", "libx264", "-preset", "hello world", "-crf", "1", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["key_name-1", 2147483647, "", {"$undefined": true}], "ok": ["-c:v", "libx264", "-preset", "fast", "-crf", "2147483647", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["a..b", -2147483648, {"$undefined": true}, 9223372036854775807], "ok": ["-c:v", "libx264", "-preset", "fast", "-crf", "-2147483648", "-pix_fmt", "yuv420p", "-threads", "9223372036854775807"], "post": true}
+{"fn": "build_video_encode_args", "args": [{"$undefined": true}, 9223372036854775807, "line1\nline2HELLO", 9223372036854775807], "ok": ["-c:v", "libx264", "-preset", "line1\nline2hello", "-crf", "9223372036854775807", "-pix_fmt", "yuv420p", "-threads", "9223372036854775807"], "post": true}
+{"fn": "build_video_encode_args", "args": ["", {"$undefined": true}, "key_name-1", 100], "error": "TypeError: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'", "post": true}
+{"fn": "build_video_encode_args", "args": ["tab\tseparated", {"$undefined": true}, "a😀b😀c", {"$undefined": true}], "error": "TypeError: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'", "post": true}
+{"fn": "build_video_encode_args", "args": ["src/a/b.ts", 100, {"$undefined": true}, 9223372036854775807], "ok": ["-c:v", "libx264", "-preset", "fast", "-crf", "100", "-pix_fmt", "yuv420p", "-threads", "9223372036854775807"], "post": true}
+{"fn": "build_video_encode_args", "args": [{"$undefined": true}, {"$undefined": true}, "src/a/b.ts"], "error": "TypeError: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'", "post": true}
+{"fn": "build_video_encode_args", "args": [{"$undefined": true}, 2147483647, {"$undefined": true}, 2147483647], "ok": ["-c:v", "libx264", "-preset", "fast", "-crf", "2147483647", "-pix_fmt", "yuv420p", "-threads", "2147483647"], "post": true}
+{"fn": "build_video_encode_args", "args": ["straße", 100, {"$undefined": true}, 2], "ok": ["-c:v", "libx264", "-preset", "fast", "-crf", "100", "-pix_fmt", "yuv420p", "-threads", "2"], "post": true}
+{"fn": "build_video_encode_args", "args": ["ünïcödé", 7, "straße", {"$undefined": true}], "ok": ["-c:v", "libx264", "-preset", "straße", "-crf", "7", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["😀", -1, {"$undefined": true}, 0], "ok": ["-c:v", "libx264", "-preset", "fast", "-crf", "-1", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["a:b:ca..b", 100, "a😀b😀c", 255], "ok": ["-c:v", "libx264", "-preset", "a😀b😀c", "-crf", "100", "-pix_fmt", "yuv420p", "-threads", "255"], "post": true}
+{"fn": "build_video_encode_args", "args": [{"$undefined": true}, 2147483647, "hello world"], "ok": ["-c:v", "libx264", "-preset", "hello world", "-crf", "2147483647", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["IN", -1, "line1\nline2ab", 2147483647], "ok": ["-c:v", "libx264", "-preset", "line1\nline2ab", "-crf", "-1", "-pix_fmt", "yuv420p", "-threads", "2147483647"], "post": true}
+{"fn": "build_video_encode_args", "args": ["😀", {"$undefined": true}, "😀", -1], "error": "TypeError: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'", "post": true}
+{"fn": "build_video_encode_args", "args": ["trailing.", 2147483647, {"$undefined": true}, 7], "ok": ["-c:v", "libx264", "-preset", "fast", "-crf", "2147483647", "-pix_fmt", "yuv420p", "-threads", "7"], "post": true}
+{"fn": "build_video_encode_args", "args": [{"$undefined": true}, 100, "😀", 1], "ok": ["-c:v", "libx264", "-preset", "😀", "-crf", "100", "-pix_fmt", "yuv420p", "-threads", "1"], "post": true}
+{"fn": "build_video_encode_args", "args": ["ns:key.patha.b.c", 1, "HELLO"], "ok": ["-c:v", "libx264", "-preset", "hello", "-crf", "1", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["a.b.c", {"$undefined": true}, ".leading", 42], "error": "TypeError: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'", "post": true}
+{"fn": "build_video_encode_args", "args": ["a😀b😀c", -100, ".leading"], "ok": ["-c:v", "libx264", "-preset", ".leading", "-crf", "-100", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["./x/**/*.json", -100, "é"], "ok": ["-c:v", "libx264", "-preset", "é", "-crf", "-100", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["src/a/b.ts", 9223372036854775807], "ok": ["-c:v", "libx264", "-preset", "fast", "-crf", "9223372036854775807", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["é", {"$undefined": true}, {"$undefined": true}, 9223372036854775807], "error": "TypeError: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'", "post": true}
+{"fn": "build_video_encode_args", "args": ["", 255, {"$undefined": true}, 2], "ok": ["-c:v", "libx264", "-preset", "fast", "-crf", "255", "-pix_fmt", "yuv420p", "-threads", "2"], "post": true}
+{"fn": "build_video_encode_args", "args": ["tab\tseparated", 0, "  padded  ", {"$undefined": true}], "ok": ["-c:v", "libx264", "-preset", "  padded  ", "-crf", "0", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": [{"$undefined": true}, {"$undefined": true}, "a.b.c", 42], "error": "TypeError: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'", "post": true}
+{"fn": "build_video_encode_args", "args": ["hello", 7, "./x/**/*.jsona:b:c", 7], "ok": ["-c:v", "libx264", "-preset", "./x/**/*.jsona:b:c", "-crf", "7", "-pix_fmt", "yuv420p", "-threads", "7"], "post": true}
+{"fn": "build_video_encode_args", "args": [{"$undefined": true}, 42, "tab\tseparated", {"$undefined": true}], "ok": ["-c:v", "libx264", "-preset", "tab\tseparated", "-crf", "42", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["Hello World", 2147483647, {"$undefined": true}, -100], "ok": ["-c:v", "libx264", "-preset", "fast", "-crf", "2147483647", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": [{"$undefined": true}, 9223372036854775807, "a😀b😀c", 255], "ok": ["-c:v", "libx264", "-preset", "a😀b😀c", "-crf", "9223372036854775807", "-pix_fmt", "yuv420p", "-threads", "255"], "post": true}
+{"fn": "build_video_encode_args", "args": ["İstanbul", 7, "BUL", -2147483648], "ok": ["-c:v", "libx264", "-preset", "bul", "-crf", "7", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["a..b", 42, "a..b", {"$undefined": true}], "ok": ["-c:v", "libx264", "-preset", "a..b", "-crf", "42", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["trailing.a:b:c", 255, ":b", 100], "ok": ["-c:v", "libx264", "-preset", ":b", "-crf", "255", "-pix_fmt", "yuv420p", "-threads", "100"], "post": true}
+{"fn": "build_video_encode_args", "args": ["tab\tseparated", {"$undefined": true}, "{name} has {count} items", 2147483647], "error": "TypeError: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'", "post": true}
+{"fn": "build_video_encode_args", "args": ["hello world", 1, "straße", 2], "ok": ["-c:v", "libx264", "-preset", "straße", "-crf", "1", "-pix_fmt", "yuv420p", "-threads", "2"], "post": true}
+{"fn": "build_video_encode_args", "args": ["straße", 255, "straße", 1], "ok": ["-c:v", "libx264", "-preset", "straße", "-crf", "255", "-pix_fmt", "yuv420p", "-threads", "1"], "post": true}
+{"fn": "build_video_encode_args", "args": ["", 2147483647, "line1\nline2", -2147483648], "ok": ["-c:v", "libx264", "-preset", "line1\nline2", "-crf", "2147483647", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": [".leadingabc", -1, {"$undefined": true}, 9223372036854775807], "ok": ["-c:v", "libx264", "-preset", "fast", "-crf", "-1", "-pix_fmt", "yuv420p", "-threads", "9223372036854775807"], "post": true}
+{"fn": "build_video_encode_args", "args": ["key_name-1", 7, "a:b:c", 0], "ok": ["-c:v", "libx264", "-preset", "a:b:c", "-crf", "7", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": [".b", {"$undefined": true}, "a..b", -1], "error": "TypeError: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'", "post": true}
+{"fn": "build_video_encode_args", "args": [{"$undefined": true}, {"$undefined": true}, {"$undefined": true}, 9223372036854775807], "error": "TypeError: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'", "post": true}
+{"fn": "build_video_encode_args", "args": [{"$undefined": true}, 9223372036854775807, "./x/**/*.json", 1], "ok": ["-c:v", "libx264", "-preset", "./x/**/*.json", "-crf", "9223372036854775807", "-pix_fmt", "yuv420p", "-threads", "1"], "post": true}
+{"fn": "build_video_encode_args", "args": [".leading.leading", 7, "Hello Worlda..b", 9223372036854775807], "ok": ["-c:v", "libx264", "-preset", "hello worlda..b", "-crf", "7", "-pix_fmt", "yuv420p", "-threads", "9223372036854775807"], "post": true}
+{"fn": "build_video_encode_args", "args": ["{name} has {count} items", {"$undefined": true}, "ab", 42], "error": "TypeError: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'", "post": true}
+{"fn": "build_video_encode_args", "args": ["straße", 100, "straße", 2147483647], "ok": ["-c:v", "libx264", "-preset", "straße", "-crf", "100", "-pix_fmt", "yuv420p", "-threads", "2147483647"], "post": true}
+{"fn": "build_video_encode_args", "args": ["aba:b:c", 9223372036854775807, "hello world", -100], "ok": ["-c:v", "libx264", "-preset", "hello world", "-crf", "9223372036854775807", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["hello world", -2147483648, "ünïcödé", 1], "ok": ["-c:v", "libx264", "-preset", "ünïcödé", "-crf", "-2147483648", "-pix_fmt", "yuv420p", "-threads", "1"], "post": true}
+{"fn": "build_video_encode_args", "args": ["{name} has {count} items", {"$undefined": true}, ":", 100], "error": "TypeError: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'", "post": true}
+{"fn": "build_video_encode_args", "args": ["ünïcödé./x/**/*.json", 2, {"$undefined": true}, -100], "ok": ["-c:v", "libx264", "-preset", "fast", "-crf", "2", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["NG", 42, ":.leading", 2], "ok": ["-c:v", "libx264", "-preset", ":.leading", "-crf", "42", "-pix_fmt", "yuv420p", "-threads", "2"], "post": true}
+{"fn": "build_video_encode_args", "args": ["ünïcödé", -2147483648, {"$undefined": true}, 2], "ok": ["-c:v", "libx264", "-preset", "fast", "-crf", "-2147483648", "-pix_fmt", "yuv420p", "-threads", "2"], "post": true}
+{"fn": "build_video_encode_args", "args": ["é", {"$undefined": true}, {"$undefined": true}, 2147483647], "error": "TypeError: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'", "post": true}
+{"fn": "build_video_encode_args", "args": [{"$undefined": true}, 1, {"$undefined": true}, 42], "ok": ["-c:v", "libx264", "-preset", "fast", "-crf", "1", "-pix_fmt", "yuv420p", "-threads", "42"], "post": true}
+{"fn": "build_video_encode_args", "args": ["abc", {"$undefined": true}, {"$undefined": true}, 100], "error": "TypeError: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'", "post": true}
+{"fn": "build_video_encode_args", "args": [{"$undefined": true}, {"$undefined": true}, {"$undefined": true}, {"$undefined": true}], "ok": ["-c:v", "libx264", "-preset", "fast", "-crf", "23", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["HELLOHELLO", 2147483647], "ok": ["-c:v", "libx264", "-preset", "fast", "-crf", "2147483647", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["a..ba", 100, "trailing.", 0], "ok": ["-c:v", "libx264", "-preset", "trailing.", "-crf", "100", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["emoji 👍🏽 mix", -1, "{name} has {count} items", 100], "ok": ["-c:v", "libx264", "-preset", "{name} has {count} items", "-crf", "-1", "-pix_fmt", "yuv420p", "-threads", "100"], "post": true}
+{"fn": "build_video_encode_args", "args": ["a.b.c", 1, "日本語のテキスト", 1], "ok": ["-c:v", "libx264", "-preset", "日本語のテキスト", "-crf", "1", "-pix_fmt", "yuv420p", "-threads", "1"], "post": true}
+{"fn": "build_video_encode_args", "args": ["a", 42, "tab\tseparated", 2], "ok": ["-c:v", "libx264", "-preset", "tab\tseparated", "-crf", "42", "-pix_fmt", "yuv420p", "-threads", "2"], "post": true}
+{"fn": "build_video_encode_args", "args": ["a:b:c", {"$undefined": true}, {"$undefined": true}, 42], "error": "TypeError: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'", "post": true}
+{"fn": "build_video_encode_args", "args": ["key_name-1", -2147483648, {"$undefined": true}, 7], "ok": ["-c:v", "libx264", "-preset", "fast", "-crf", "-2147483648", "-pix_fmt", "yuv420p", "-threads", "7"], "post": true}
+{"fn": "build_video_encode_args", "args": ["g.", 255, "atrailing.", {"$undefined": true}], "ok": ["-c:v", "libx264", "-preset", "atrailing.", "-crf", "255", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": [{"$undefined": true}, 9223372036854775807, {"$undefined": true}, -100], "ok": ["-c:v", "libx264", "-preset", "fast", "-crf", "9223372036854775807", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["src/a/b.ts", {"$undefined": true}, {"$undefined": true}, 9223372036854775807], "error": "TypeError: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'", "post": true}
+{"fn": "build_video_encode_args", "args": ["trailing.", 2, ".leading", 7], "ok": ["-c:v", "libx264", "-preset", ".leading", "-crf", "2", "-pix_fmt", "yuv420p", "-threads", "7"], "post": true}
+{"fn": "build_video_encode_args", "args": ["straße", -100, "traß", -1], "ok": ["-c:v", "libx264", "-preset", "traß", "-crf", "-100", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": [{"$undefined": true}, 100, "src/a/b.ts", 7], "ok": ["-c:v", "libx264", "-preset", "src/a/b.ts", "-crf", "100", "-pix_fmt", "yuv420p", "-threads", "7"], "post": true}
+{"fn": "build_video_encode_args", "args": ["adin", {"$undefined": true}, ".leading", 100], "error": "TypeError: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'", "post": true}
+{"fn": "build_video_encode_args", "args": ["é", 9223372036854775807, "HELLO", 2], "ok": ["-c:v", "libx264", "-preset", "hello", "-crf", "9223372036854775807", "-pix_fmt", "yuv420p", "-threads", "2"], "post": true}
+{"fn": "build_video_encode_args", "args": [{"$undefined": true}, 2, ".leadingab", {"$undefined": true}], "ok": ["-c:v", "libx264", "-preset", ".leadingab", "-crf", "2", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": [{"$undefined": true}, {"$undefined": true}, "src/a/b.ts", -100], "error": "TypeError: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'", "post": true}
+{"fn": "build_video_encode_args", "args": ["HELLO", -1, ":{name} has {count} items", 7], "ok": ["-c:v", "libx264", "-preset", ":{name} has {count} items", "-crf", "-1", "-pix_fmt", "yuv420p", "-threads", "7"], "post": true}
+{"fn": "build_video_encode_args", "args": ["ab", {"$undefined": true}, "ünïcödé", {"$undefined": true}], "error": "TypeError: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'", "post": true}
+{"fn": "build_video_encode_args", "args": ["ünïcödé", {"$undefined": true}, "😀hello", 1], "error": "TypeError: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'", "post": true}
+{"fn": "build_video_encode_args", "args": [{"$undefined": true}, 7, "abkey_name-1", {"$undefined": true}], "ok": ["-c:v", "libx264", "-preset", "abkey_name-1", "-crf", "7", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["ΣΊΣΥΦΟΣ", 7, ":", 2], "ok": ["-c:v", "libx264", "-preset", ":", "-crf", "7", "-pix_fmt", "yuv420p", "-threads", "2"], "post": true}
+{"fn": "build_video_encode_args", "args": ["key_name-1", -2147483648, "-", 7], "ok": ["-c:v", "libx264", "-preset", "-", "-crf", "-2147483648", "-pix_fmt", "yuv420p", "-threads", "7"], "post": true}
+{"fn": "build_video_encode_args", "args": ["emoji 👍🏽 mix", -1, "i", 9223372036854775807], "ok": ["-c:v", "libx264", "-preset", "i", "-crf", "-1", "-pix_fmt", "yuv420p", "-threads", "9223372036854775807"], "post": true}
+{"fn": "build_video_encode_args", "args": [{"$undefined": true}, 2, {"$undefined": true}, 255], "ok": ["-c:v", "libx264", "-preset", "fast", "-crf", "2", "-pix_fmt", "yuv420p", "-threads", "255"], "post": true}
+{"fn": "build_video_encode_args", "args": ["a.b.c", {"$undefined": true}, {"$undefined": true}, {"$undefined": true}], "ok": ["-c:v", "libx264", "-preset", "fast", "-crf", "23", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": [{"$undefined": true}, 1, {"$undefined": true}, 1], "ok": ["-c:v", "libx264", "-preset", "fast", "-crf", "1", "-pix_fmt", "yuv420p", "-threads", "1"], "post": true}
+{"fn": "build_video_encode_args", "args": [{"$undefined": true}, 255, "abc", 2], "ok": ["-c:v", "libx264", "-preset", "abc", "-crf", "255", "-pix_fmt", "yuv420p", "-threads", "2"], "post": true}
+{"fn": "build_video_encode_args", "args": ["{name} has {count} items", 2147483647, "a..b", -1], "ok": ["-c:v", "libx264", "-preset", "a..b", "-crf", "2147483647", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["", -100, "﻿bom"], "ok": ["-c:v", "libx264", "-preset", "﻿bom", "-crf", "-100", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["emoji 👍🏽 mix:", -2147483648, {"$undefined": true}, -100], "ok": ["-c:v", "libx264", "-preset", "fast", "-crf", "-2147483648", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["Hello World", {"$undefined": true}, "hello world", 42], "error": "TypeError: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'", "post": true}
+{"fn": "build_video_encode_args", "args": ["a..bsrc/a/b.ts", 9223372036854775807, "emoji 👍🏽 mix", 7], "ok": ["-c:v", "libx264", "-preset", "emoji 👍🏽 mix", "-crf", "9223372036854775807", "-pix_fmt", "yuv420p", "-threads", "7"], "post": true}
+{"fn": "build_video_encode_args", "args": ["a:b:c", -1, "", 42], "ok": ["-c:v", "libx264", "-preset", "fast", "-crf", "-1", "-pix_fmt", "yuv420p", "-threads", "42"], "post": true}
+{"fn": "build_video_encode_args", "args": ["HELLO", 2, "", 2], "ok": ["-c:v", "libx264", "-preset", "fast", "-crf", "2", "-pix_fmt", "yuv420p", "-threads", "2"], "post": true}
+{"fn": "build_video_encode_args", "args": [{"$undefined": true}, {"$undefined": true}, "İstanbul", 42], "error": "TypeError: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'", "post": true}
+{"fn": "build_video_encode_args", "args": ["  padded  ", 9223372036854775807, {"$undefined": true}, 7], "ok": ["-c:v", "libx264", "-preset", "fast", "-crf", "9223372036854775807", "-pix_fmt", "yuv420p", "-threads", "7"], "post": true}
+{"fn": "build_video_encode_args", "args": ["é", -100, "😀", 2], "ok": ["-c:v", "libx264", "-preset", "😀", "-crf", "-100", "-pix_fmt", "yuv420p", "-threads", "2"], "post": true}
+{"fn": "build_video_encode_args", "args": ["hello world", 7, {"$undefined": true}, 9223372036854775807], "ok": ["-c:v", "libx264", "-preset", "fast", "-crf", "7", "-pix_fmt", "yuv420p", "-threads", "9223372036854775807"], "post": true}
+{"fn": "build_video_encode_args", "args": [{"$undefined": true}, 2147483647, "ab", 42], "ok": ["-c:v", "libx264", "-preset", "ab", "-crf", "2147483647", "-pix_fmt", "yuv420p", "-threads", "42"], "post": true}
+{"fn": "build_video_encode_args", "args": ["ÖDÉ", -100, "ünïcödé", 100], "ok": ["-c:v", "libx264", "-preset", "ünïcödé", "-crf", "-100", "-pix_fmt", "yuv420p", "-threads", "100"], "post": true}
+{"fn": "build_video_encode_args", "args": [{"$undefined": true}, 2, ":", -2147483648], "ok": ["-c:v", "libx264", "-preset", ":", "-crf", "2", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["ünïcödé", 100, "﻿bom", 2147483647], "ok": ["-c:v", "libx264", "-preset", "﻿bom", "-crf", "100", "-pix_fmt", "yuv420p", "-threads", "2147483647"], "post": true}
+{"fn": "build_video_encode_args", "args": ["ünïcödé", -2147483648, {"$undefined": true}, {"$undefined": true}], "ok": ["-c:v", "libx264", "-preset", "fast", "-crf", "-2147483648", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": [{"$undefined": true}, 0, ".leading"], "ok": ["-c:v", "libx264", "-preset", ".leading", "-crf", "0", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["😀", 2147483647, "a😀b😀c", -2147483648], "ok": ["-c:v", "libx264", "-preset", "a😀b😀c", "-crf", "2147483647", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": [{"$undefined": true}, -100, "a..b", -2147483648], "ok": ["-c:v", "libx264", "-preset", "a..b", "-crf", "-100", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["﻿bom", 2, "İstanbul"], "ok": ["-c:v", "libx264", "-preset", "i̇stanbul", "-crf", "2", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["a😀b😀cHELLO", -100, ":", {"$undefined": true}], "ok": ["-c:v", "libx264", "-preset", ":", "-crf", "-100", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["a.b.c", 2147483647], "ok": ["-c:v", "libx264", "-preset", "fast", "-crf", "2147483647", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["  padded  ", 2, "a.b.c"], "ok": ["-c:v", "libx264", "-preset", "a.b.c", "-crf", "2", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": [".leading", 2, ".leading", 255], "ok": ["-c:v", "libx264", "-preset", ".leading", "-crf", "2", "-pix_fmt", "yuv420p", "-threads", "255"], "post": true}
+{"fn": "build_video_encode_args", "args": ["./x/**/*.json", {"$undefined": true}, {"$undefined": true}, {"$undefined": true}], "ok": ["-c:v", "libx264", "-preset", "fast", "-crf", "23", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["emoji 👍🏽 mix", {"$undefined": true}, {"$undefined": true}, -1], "error": "TypeError: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'", "post": true}
+{"fn": "build_video_encode_args", "args": ["a.b.c", {"$undefined": true}, "é", 255], "error": "TypeError: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'", "post": true}
+{"fn": "build_video_encode_args", "args": ["HELLO", 9223372036854775807, "ns:key.path", {"$undefined": true}], "ok": ["-c:v", "libx264", "-preset", "ns:key.path", "-crf", "9223372036854775807", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["ΣΊΣΥΦΟΣ", {"$undefined": true}, "a.b.c", -1], "error": "TypeError: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'", "post": true}
+{"fn": "build_video_encode_args", "args": ["Hello World", 42, "  padded  ", 42], "ok": ["-c:v", "libx264", "-preset", "  padded  ", "-crf", "42", "-pix_fmt", "yuv420p", "-threads", "42"], "post": true}
+{"fn": "build_video_encode_args", "args": ["a😀b😀c", -2147483648, "a.b.c", 2147483647], "ok": ["-c:v", "libx264", "-preset", "a.b.c", "-crf", "-2147483648", "-pix_fmt", "yuv420p", "-threads", "2147483647"], "post": true}
+{"fn": "build_video_encode_args", "args": [{"$undefined": true}, -1, "hello world", {"$undefined": true}], "ok": ["-c:v", "libx264", "-preset", "hello world", "-crf", "-1", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["trailing.", {"$undefined": true}, "straße", 100], "error": "TypeError: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'", "post": true}
+{"fn": "build_video_encode_args", "args": ["hello", 42, {"$undefined": true}, 2], "ok": ["-c:v", "libx264", "-preset", "fast", "-crf", "42", "-pix_fmt", "yuv420p", "-threads", "2"], "post": true}
+{"fn": "build_video_encode_args", "args": ["  padded  ", -100, "./x/**/*.json", 1], "ok": ["-c:v", "libx264", "-preset", "./x/**/*.json", "-crf", "-100", "-pix_fmt", "yuv420p", "-threads", "1"], "post": true}
+{"fn": "build_video_encode_args", "args": [{"$undefined": true}, {"$undefined": true}, "﻿bom", {"$undefined": true}], "error": "TypeError: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'", "post": true}
+{"fn": "build_video_encode_args", "args": [{"$undefined": true}, 100, {"$undefined": true}, {"$undefined": true}], "ok": ["-c:v", "libx264", "-preset", "fast", "-crf", "100", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["a😀b😀c", 100, "hello world", 0], "ok": ["-c:v", "libx264", "-preset", "hello world", "-crf", "100", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["é", 7, "straße", {"$undefined": true}], "ok": ["-c:v", "libx264", "-preset", "straße", "-crf", "7", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["src/a/b.ts", {"$undefined": true}, "src/a/b.tsa:b:c", {"$undefined": true}], "error": "TypeError: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'", "post": true}
+{"fn": "build_video_encode_args", "args": [{"$undefined": true}, 255, "ünïcödé"], "ok": ["-c:v", "libx264", "-preset", "ünïcödé", "-crf", "255", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["ΣΊΣΥΦΟΣ.leading", {"$undefined": true}, {"$undefined": true}, 2147483647], "error": "TypeError: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'", "post": true}
+{"fn": "build_video_encode_args", "args": ["a.b.c", -100, "ab"], "ok": ["-c:v", "libx264", "-preset", "ab", "-crf", "-100", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["hello", 2, "a:b:c", 255], "ok": ["-c:v", "libx264", "-preset", "a:b:c", "-crf", "2", "-pix_fmt", "yuv420p", "-threads", "255"], "post": true}
+{"fn": "build_video_encode_args", "args": ["a:b:cns:key.path", 0, ":B:CNS:KEY.PA", {"$undefined": true}], "ok": ["-c:v", "libx264", "-preset", ":b:cns:key.pa", "-crf", "0", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["ünïcödé", {"$undefined": true}, "emoji 👍🏽 mix", 1], "error": "TypeError: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'", "post": true}
+{"fn": "build_video_encode_args", "args": [{"$undefined": true}, 2147483647, "abca:b:c", -1], "ok": ["-c:v", "libx264", "-preset", "abca:b:c", "-crf", "2147483647", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": [{"$undefined": true}, 100, "hello worldHELLO", 2147483647], "ok": ["-c:v", "libx264", "-preset", "hello worldhello", "-crf", "100", "-pix_fmt", "yuv420p", "-threads", "2147483647"], "post": true}
+{"fn": "build_video_encode_args", "args": ["héllo wörld", 100, "hello worldHELLO", 2147483647], "ok": ["-c:v", "libx264", "-preset", "hello worldhello", "-crf", "100", "-pix_fmt", "yuv420p", "-threads", "2147483647"], "post": true}
+{"fn": "build_video_encode_args", "args": ["👍🏽 thumbs", 100, "hello worldHELLO", 2147483647], "ok": ["-c:v", "libx264", "-preset", "hello worldhello", "-crf", "100", "-pix_fmt", "yuv420p", "-threads", "2147483647"], "post": true}
+{"fn": "build_video_encode_args", "args": ["日本語", 100, "hello worldHELLO", 2147483647], "ok": ["-c:v", "libx264", "-preset", "hello worldhello", "-crf", "100", "-pix_fmt", "yuv420p", "-threads", "2147483647"], "post": true}
+{"fn": "build_video_encode_args", "args": ["", 100, "hello worldHELLO", 2147483647], "ok": ["-c:v", "libx264", "-preset", "hello worldhello", "-crf", "100", "-pix_fmt", "yuv420p", "-threads", "2147483647"], "post": true}
+{"fn": "build_video_encode_args", "args": ["é", 100, "hello worldHELLO", 2147483647], "ok": ["-c:v", "libx264", "-preset", "hello worldhello", "-crf", "100", "-pix_fmt", "yuv420p", "-threads", "2147483647"], "post": true}
+{"fn": "build_video_encode_args", "args": ["İstanbul", 100, "hello worldHELLO", 2147483647], "ok": ["-c:v", "libx264", "-preset", "hello worldhello", "-crf", "100", "-pix_fmt", "yuv420p", "-threads", "2147483647"], "post": true}
+{"fn": "build_video_encode_args", "args": ["straße", 100, "hello worldHELLO", 2147483647], "ok": ["-c:v", "libx264", "-preset", "hello worldhello", "-crf", "100", "-pix_fmt", "yuv420p", "-threads", "2147483647"], "post": true}
+{"fn": "build_video_encode_args", "args": ["ılık ırmak", 100, "hello worldHELLO", 2147483647], "ok": ["-c:v", "libx264", "-preset", "hello worldhello", "-crf", "100", "-pix_fmt", "yuv420p", "-threads", "2147483647"], "post": true}
+{"fn": "build_video_encode_args", "args": ["👨‍👩‍👧 family", 100, "hello worldHELLO", 2147483647], "ok": ["-c:v", "libx264", "-preset", "hello worldhello", "-crf", "100", "-pix_fmt", "yuv420p", "-threads", "2147483647"], "post": true}
+{"fn": "build_video_encode_args", "args": ["a b", 100, "hello worldHELLO", 2147483647], "ok": ["-c:v", "libx264", "-preset", "hello worldhello", "-crf", "100", "-pix_fmt", "yuv420p", "-threads", "2147483647"], "post": true}
+{"fn": "build_video_encode_args", "args": ["ΣΊΣΥΦΟΣ", 100, "hello worldHELLO", 2147483647], "ok": ["-c:v", "libx264", "-preset", "hello worldhello", "-crf", "100", "-pix_fmt", "yuv420p", "-threads", "2147483647"], "post": true}
+{"fn": "build_video_encode_args", "args": ["a😀b", 100, "hello worldHELLO", 2147483647], "ok": ["-c:v", "libx264", "-preset", "hello worldhello", "-crf", "100", "-pix_fmt", "yuv420p", "-threads", "2147483647"], "post": true}
+{"fn": "build_video_encode_args", "args": ["﻿bom", 100, "hello worldHELLO", 2147483647], "ok": ["-c:v", "libx264", "-preset", "hello worldhello", "-crf", "100", "-pix_fmt", "yuv420p", "-threads", "2147483647"], "post": true}
+{"fn": "build_video_encode_args", "args": ["a²b x½ y①", 100, "hello worldHELLO", 2147483647], "ok": ["-c:v", "libx264", "-preset", "hello worldhello", "-crf", "100", "-pix_fmt", "yuv420p", "-threads", "2147483647"], "post": true}
+{"fn": "build_video_encode_args", "args": ["aⅠb Ⅻ", 100, "hello worldHELLO", 2147483647], "ok": ["-c:v", "libx264", "-preset", "hello worldhello", "-crf", "100", "-pix_fmt", "yuv420p", "-threads", "2147483647"], "post": true}
+{"fn": "build_video_encode_args", "args": ["a𐐀b 𝐀bc", 100, "hello worldHELLO", 2147483647], "ok": ["-c:v", "libx264", "-preset", "hello worldhello", "-crf", "100", "-pix_fmt", "yuv420p", "-threads", "2147483647"], "post": true}
+{"fn": "build_video_encode_args", "args": ["कि ٣٤", 100, "hello worldHELLO", 2147483647], "ok": ["-c:v", "libx264", "-preset", "hello worldhello", "-crf", "100", "-pix_fmt", "yuv420p", "-threads", "2147483647"], "post": true}
+{"fn": "build_video_encode_args", "args": ["a", {"$undefined": true}, "hello worldHELLO", 2147483647], "error": "TypeError: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'", "post": true}
+{"fn": "build_video_encode_args", "args": ["a", -7, "hello worldHELLO", 2147483647], "ok": ["-c:v", "libx264", "-preset", "hello worldhello", "-crf", "-7", "-pix_fmt", "yuv420p", "-threads", "2147483647"], "post": true}
+{"fn": "build_video_encode_args", "args": ["a", -1, "hello worldHELLO", 2147483647], "ok": ["-c:v", "libx264", "-preset", "hello worldhello", "-crf", "-1", "-pix_fmt", "yuv420p", "-threads", "2147483647"], "post": true}
+{"fn": "build_video_encode_args", "args": ["a", 0, "hello worldHELLO", 2147483647], "ok": ["-c:v", "libx264", "-preset", "hello worldhello", "-crf", "0", "-pix_fmt", "yuv420p", "-threads", "2147483647"], "post": true}
+{"fn": "build_video_encode_args", "args": ["a", 2147483648, "hello worldHELLO", 2147483647], "ok": ["-c:v", "libx264", "-preset", "hello worldhello", "-crf", "2147483648", "-pix_fmt", "yuv420p", "-threads", "2147483647"], "post": true}
+{"fn": "build_video_encode_args", "args": ["a", -2147483649, "hello worldHELLO", 2147483647], "ok": ["-c:v", "libx264", "-preset", "hello worldhello", "-crf", "-2147483649", "-pix_fmt", "yuv420p", "-threads", "2147483647"], "post": true}
+{"fn": "build_video_encode_args", "args": ["a", 9007199254740993, "hello worldHELLO", 2147483647], "ok": ["-c:v", "libx264", "-preset", "hello worldhello", "-crf", "9007199254740993", "-pix_fmt", "yuv420p", "-threads", "2147483647"], "post": true}
+{"fn": "build_video_encode_args", "args": ["a", 9223372036854775807, "hello worldHELLO", 2147483647], "ok": ["-c:v", "libx264", "-preset", "hello worldhello", "-crf", "9223372036854775807", "-pix_fmt", "yuv420p", "-threads", "2147483647"], "post": true}
+{"fn": "build_video_encode_args", "args": ["a", -9223372036854775808, "hello worldHELLO", 2147483647], "ok": ["-c:v", "libx264", "-preset", "hello worldhello", "-crf", "-9223372036854775808", "-pix_fmt", "yuv420p", "-threads", "2147483647"], "post": true}
+{"fn": "build_video_encode_args", "args": ["a", 100, {"$undefined": true}, 2147483647], "ok": ["-c:v", "libx264", "-preset", "fast", "-crf", "100", "-pix_fmt", "yuv420p", "-threads", "2147483647"], "post": true}
+{"fn": "build_video_encode_args", "args": ["a", 100, "héllo wörld", 2147483647], "ok": ["-c:v", "libx264", "-preset", "héllo wörld", "-crf", "100", "-pix_fmt", "yuv420p", "-threads", "2147483647"], "post": true}
+{"fn": "build_video_encode_args", "args": ["a", 100, "👍🏽 thumbs", 2147483647], "ok": ["-c:v", "libx264", "-preset", "👍🏽 thumbs", "-crf", "100", "-pix_fmt", "yuv420p", "-threads", "2147483647"], "post": true}
+{"fn": "build_video_encode_args", "args": ["a", 100, "日本語", 2147483647], "ok": ["-c:v", "libx264", "-preset", "日本語", "-crf", "100", "-pix_fmt", "yuv420p", "-threads", "2147483647"], "post": true}
+{"fn": "build_video_encode_args", "args": ["a", 100, "", 2147483647], "ok": ["-c:v", "libx264", "-preset", "fast", "-crf", "100", "-pix_fmt", "yuv420p", "-threads", "2147483647"], "post": true}
+{"fn": "build_video_encode_args", "args": ["a", 100, "é", 2147483647], "ok": ["-c:v", "libx264", "-preset", "é", "-crf", "100", "-pix_fmt", "yuv420p", "-threads", "2147483647"], "post": true}
+{"fn": "build_video_encode_args", "args": ["a", 100, "İstanbul", 2147483647], "ok": ["-c:v", "libx264", "-preset", "i̇stanbul", "-crf", "100", "-pix_fmt", "yuv420p", "-threads", "2147483647"], "post": true}
+{"fn": "build_video_encode_args", "args": ["a", 100, "straße", 2147483647], "ok": ["-c:v", "libx264", "-preset", "straße", "-crf", "100", "-pix_fmt", "yuv420p", "-threads", "2147483647"], "post": true}
+{"fn": "build_video_encode_args", "args": ["a", 100, "ılık ırmak", 2147483647], "ok": ["-c:v", "libx264", "-preset", "ılık ırmak", "-crf", "100", "-pix_fmt", "yuv420p", "-threads", "2147483647"], "post": true}
+{"fn": "build_video_encode_args", "args": ["a", 100, "👨‍👩‍👧 family", 2147483647], "ok": ["-c:v", "libx264", "-preset", "👨‍👩‍👧 family", "-crf", "100", "-pix_fmt", "yuv420p", "-threads", "2147483647"], "post": true}
+{"fn": "build_video_encode_args", "args": ["a", 100, "a b", 2147483647], "ok": ["-c:v", "libx264", "-preset", "a b", "-crf", "100", "-pix_fmt", "yuv420p", "-threads", "2147483647"], "post": true}
+{"fn": "build_video_encode_args", "args": ["a", 100, "ΣΊΣΥΦΟΣ", 2147483647], "ok": ["-c:v", "libx264", "-preset", "σίσυφος", "-crf", "100", "-pix_fmt", "yuv420p", "-threads", "2147483647"], "post": true}
+{"fn": "build_video_encode_args", "args": ["a", 100, "a😀b", 2147483647], "ok": ["-c:v", "libx264", "-preset", "a😀b", "-crf", "100", "-pix_fmt", "yuv420p", "-threads", "2147483647"], "post": true}
+{"fn": "build_video_encode_args", "args": ["a", 100, "﻿bom", 2147483647], "ok": ["-c:v", "libx264", "-preset", "﻿bom", "-crf", "100", "-pix_fmt", "yuv420p", "-threads", "2147483647"], "post": true}
+{"fn": "build_video_encode_args", "args": ["a", 100, "a²b x½ y①", 2147483647], "ok": ["-c:v", "libx264", "-preset", "a²b x½ y①", "-crf", "100", "-pix_fmt", "yuv420p", "-threads", "2147483647"], "post": true}
+{"fn": "build_video_encode_args", "args": ["a", 100, "aⅠb Ⅻ", 2147483647], "ok": ["-c:v", "libx264", "-preset", "aⅰb ⅻ", "-crf", "100", "-pix_fmt", "yuv420p", "-threads", "2147483647"], "post": true}
+{"fn": "build_video_encode_args", "args": ["a", 100, "a𐐀b 𝐀bc", 2147483647], "ok": ["-c:v", "libx264", "-preset", "a𐐨b 𝐀bc", "-crf", "100", "-pix_fmt", "yuv420p", "-threads", "2147483647"], "post": true}
+{"fn": "build_video_encode_args", "args": ["a", 100, "कि ٣٤", 2147483647], "ok": ["-c:v", "libx264", "-preset", "कि ٣٤", "-crf", "100", "-pix_fmt", "yuv420p", "-threads", "2147483647"], "post": true}
+{"fn": "build_video_encode_args", "args": ["a", 100, "hello worldHELLO", {"$undefined": true}], "ok": ["-c:v", "libx264", "-preset", "hello worldhello", "-crf", "100", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["a", 100, "hello worldHELLO", -7], "ok": ["-c:v", "libx264", "-preset", "hello worldhello", "-crf", "100", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["a", 100, "hello worldHELLO", -1], "ok": ["-c:v", "libx264", "-preset", "hello worldhello", "-crf", "100", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["a", 100, "hello worldHELLO", 0], "ok": ["-c:v", "libx264", "-preset", "hello worldhello", "-crf", "100", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["a", 100, "hello worldHELLO", 2147483648], "ok": ["-c:v", "libx264", "-preset", "hello worldhello", "-crf", "100", "-pix_fmt", "yuv420p", "-threads", "2147483648"], "post": true}
+{"fn": "build_video_encode_args", "args": ["a", 100, "hello worldHELLO", -2147483649], "ok": ["-c:v", "libx264", "-preset", "hello worldhello", "-crf", "100", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_video_encode_args", "args": ["a", 100, "hello worldHELLO", 9007199254740993], "ok": ["-c:v", "libx264", "-preset", "hello worldhello", "-crf", "100", "-pix_fmt", "yuv420p", "-threads", "9007199254740993"], "post": true}
+{"fn": "build_video_encode_args", "args": ["a", 100, "hello worldHELLO", 9223372036854775807], "ok": ["-c:v", "libx264", "-preset", "hello worldhello", "-crf", "100", "-pix_fmt", "yuv420p", "-threads", "9223372036854775807"], "post": true}
+{"fn": "build_video_encode_args", "args": ["a", 100, "hello worldHELLO", -9223372036854775808], "ok": ["-c:v", "libx264", "-preset", "hello worldhello", "-crf", "100", "-pix_fmt", "yuv420p"], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["tab\tseparated", {"$undefined": true}], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["trailing.", false], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": [{"$undefined": true}, true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["emoji 👍🏽 mixΣΊΣΥΦΟΣ", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": [":", {"$undefined": true}], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["İstanbul"], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["a.b.ca😀b😀c", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["a😀b😀c", {"$undefined": true}], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["ünïcödé"], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["  padded  ", false], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["ns:key.path", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["trailing.", {"$undefined": true}], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["İstanbul", false], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["Hello World", false], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": [{"$undefined": true}, false], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["emoji 👍🏽 mix", {"$undefined": true}], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": [], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["a.b.ctrailing."], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["HELLOemoji 👍🏽 mix", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["日本語のテキスト", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["straße", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["a", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["ünïcödé", false], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": [{"$undefined": true}, {"$undefined": true}], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["ΣΊΣΥΦΟΣ", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["HELLOa:b:c", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["a.b.c", false], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["line1\nline2", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["src/a/b.ts", false], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["trailing.", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["a😀b😀c", false], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["a:b:c", false], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["a.b.c", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": [{"$undefined": true}], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["trailing."], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["./x/**/*.jsonhello", false], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["abc", {"$undefined": true}], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["straßeemoji 👍🏽 mix", {"$undefined": true}], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["ΣΊΣΥΦΟΣ", false], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["hello", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["abc  padded  ", false], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["﻿bom", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["a..b", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["emoji 👍🏽 mix", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["a:b:c😀", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": [":"], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["😀  padded  ", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["a:b:c", {"$undefined": true}], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["abc", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": [":", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["éemoji 👍🏽 mix", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["日本語のテキスト", false], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["HELLOab", {"$undefined": true}], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["./x/**/*.jsona..b", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["﻿bom"], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["a", false], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["﻿bomΣΊΣΥΦΟΣ", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["", false], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["trailing.ns:key.path", false], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["hello", false], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["a:b:c", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["a..b", false], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["ab", false], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["key_name-1", false], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["Hello Worldünïcödé", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": [".leading"], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["HELLO"], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["abc"], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": [":", false], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["a..bstraße"], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["a:b:c"], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["./x/**/*.jsona"], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["éhello world", {"$undefined": true}], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["😀", false], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["ΣΊΣΥΦΟΣ😀", false], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["emoji 👍🏽 mix", false], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["{name} has {count} items", {"$undefined": true}], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["  padded  hello", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["日本語のテキスト"], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["./x/**/*.json", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["./x/**/*.json", false], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["tab\tseparated", false], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["😀", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["é", false], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["HELLO", false], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["é", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": [".leading", false], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["  padded  "], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["key_name-1./x/**/*.json", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["line1\nline2", false], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": [".leading", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["a"], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["key_name-1", {"$undefined": true}], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["abc", false], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["a😀b😀chello world", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["src/a/b.ts", {"$undefined": true}], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["😀"], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["ab😀", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["﻿bom", false], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["tab\tseparatedΣΊΣΥΦΟΣ", false], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["abc😀"], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["Hello World", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["HELLOabc", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["{name} has {count} items", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["trailing.HELLO", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["hello world"], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["tab\tseparated"], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["日本語のテキストİstanbul", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["日本語のテキスト", {"$undefined": true}], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["src/a/b.ts", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["abhello world", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["a", {"$undefined": true}], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["﻿bomline1\nline2", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["Hello World"], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["ns:key.path", false], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["ns:key.pathhello", false], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["straßeline1\nline2", false], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["ünïcödé", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["key_name-1", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["straße", {"$undefined": true}], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["日本語のテキストa😀b😀c", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["é", {"$undefined": true}], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["src/a/b.tsns:key.path", false], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["a:b:chello world", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["hello world", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["{name} has {count} items", false], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["ab"], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["line1\nline2"], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["", {"$undefined": true}], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["HELLO", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["HELLOsrc/a/b.ts", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["a:b:csrc/a/b.ts"], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["a😀b😀chello", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["emoji 👍🏽 mix"], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["a:b:cemoji 👍🏽 mix", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["{name} has {count} itemshello world", {"$undefined": true}], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": [""], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["abhello", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["line1\nline2trailing.", {"$undefined": true}], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["﻿bomhello world", false], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["a😀b😀ca", {"$undefined": true}], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["ünïcödéa.b.c", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["straße"], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["ΣΊΣΥΦΟΣHELLO", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["  padded  ", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["hello worlda😀b😀c", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["key_name-1HELLO", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["😀İstanbul", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["Hello World./x/**/*.json", false], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["key_name-1a.b.c", {"$undefined": true}], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["trailing.😀", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["a..b"], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["a😀b😀c", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["İstanbul", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["a..bsrc/a/b.ts", false], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["日本語のテキストtab\tseparated", false], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["😀", {"$undefined": true}], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["{name} has {count} items./x/**/*.json", false], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["hello world", false], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["emoji 👍🏽 mixhello", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["日本語のテキストstraße", false], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["ΣΊΣΥΦΟΣstraße", {"$undefined": true}], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["HELLOhello", {"$undefined": true}], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["ns:key.path"], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["hello worldünïcödé", false], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["ab.leading"], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["src/a/b.tsİstanbul", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["hello", {"$undefined": true}], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["ünïcödé😀", {"$undefined": true}], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["./x/**/*.json"], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["ns:key.path", {"$undefined": true}], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["tab\tseparated", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["abstraße", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["HELLOsrc/a/b.ts", {"$undefined": true}], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["src/a/b.tshello world", false], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["hello world", {"$undefined": true}], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["emoji 👍🏽 mixé", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["  padded  é", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["abcHELLO", false], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["straßetrailing.", false], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["key_name-1Hello World", {"$undefined": true}], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["  padded  ﻿bom", false], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["a.b.chello", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["hello"], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["hello.leading", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["İstanbul", {"$undefined": true}], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["a:b:chello"], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["ünïcödéHELLO", false], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["日本語のテキスト﻿bom", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["Hello World", {"$undefined": true}], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["a.b.chello world", false], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["a.b.cHELLO", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["ΣΊΣΥΦΟΣ"], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["Hello Worldünïcödé", {"$undefined": true}], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["ΣΊΣΥΦΟΣé"], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["  padded  ", {"$undefined": true}], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["./x/**/*.jsonünïcödé", true], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["src/a/b.ts"], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["ΣΊΣΥΦΟΣ:", false], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["héllo wörld", {"$undefined": true}], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["👍🏽 thumbs", {"$undefined": true}], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["日本語", {"$undefined": true}], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["ılık ırmak", {"$undefined": true}], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["👨‍👩‍👧 family", {"$undefined": true}], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["a b", {"$undefined": true}], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["ΣΊΣΥΦΟΣ", {"$undefined": true}], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["a😀b", {"$undefined": true}], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["﻿bom", {"$undefined": true}], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["a²b x½ y①", {"$undefined": true}], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["aⅠb Ⅻ", {"$undefined": true}], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["a𐐀b 𝐀bc", {"$undefined": true}], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["कि ٣٤", {"$undefined": true}], "ok": [], "post": true}
+{"fn": "build_hwaccel_decode_args", "args": ["libx264", true], "ok": [], "post": true,"from":{"source":"tests","file":"tests\\test_video_cutter.py","line":138,"test":"TestVideoCutter.test_ffmpeg_crop_thumbnail_and_cut_segment_e2e"}}
+{"fn": "build_video_encode_args", "args": ["h264_amf", 23, "fast"], "ok": ["-c:v", "h264_amf", "-usage", "transcoding", "-quality", "balanced", "-rc", "cqp", "-qp_i", "23", "-qp_p", "23", "-pix_fmt", "yuv420p"], "post": true,"from":{"source":"tests","file":"app\\ui\\widgets\\video_tab.py","line":54}}
+{"fn": "build_video_encode_args", "args": ["libx264", 23, "fast", 0], "ok": ["-c:v", "libx264", "-preset", "fast", "-crf", "23", "-pix_fmt", "yuv420p"], "post": true,"from":{"source":"tests","file":"tests\\test_video_cutter.py","line":138,"test":"TestVideoCutter.test_ffmpeg_crop_thumbnail_and_cut_segment_e2e"}}
+{"fn": "classify_gpu_adapter", "args": ["AMD Radeon RX 6600", "Advanced Micro Devices, Inc.", 4293918720], "ok": {"name": "AMD Radeon RX 6600", "vendor": "amd", "tier": 1, "tier_label": "GPU Dedikasi", "encoder": "h264_amf", "vram_bytes": 4293918720}, "post": true,"from":{"source":"tests","file":"app\\ui\\widgets\\video_tab.py","line":54}}
+{"fn": "classify_gpu_adapter", "args": ["NVIDIA GeForce RTX 4060"], "ok": {"name": "NVIDIA GeForce RTX 4060", "vendor": "nvidia", "tier": 1, "tier_label": "GPU Dedikasi", "encoder": "h264_nvenc", "vram_bytes": 0}, "post": true,"from":{"source":"tests","file":"tests\\test_video_cutter.py","line":63,"test":"TestVideoCutter.test_classify_gpu_adapter_and_encoder_profile_tiers"}}
+{"fn": "classify_gpu_adapter", "args": ["Intel(R) UHD Graphics 630"], "ok": {"name": "Intel(R) UHD Graphics 630", "vendor": "intel", "tier": 2, "tier_label": "iGPU", "encoder": "h264_qsv", "vram_bytes": 0}, "post": true,"from":{"source":"tests","file":"tests\\test_video_cutter.py","line":67,"test":"TestVideoCutter.test_classify_gpu_adapter_and_encoder_profile_tiers"}}
+{"fn": "classify_gpu_adapter", "args": ["Microsoft Basic Render Driver"], "ok": null, "post": true,"from":{"source":"tests","file":"tests\\test_video_cutter.py","line":71,"test":"TestVideoCutter.test_classify_gpu_adapter_and_encoder_profile_tiers"}}

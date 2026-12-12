@@ -1,0 +1,62 @@
+{
+  "unit": "app/core/pause_parser.py",
+  "files": 1,
+  "fingerprint": "04af757691d030d7",
+  "file_sha256": {
+    "app/core/pause_parser.py": "8bd463d68ff50d0c3861a4f39f4e42793db45092c1eab2f010d599cb8c05a490"
+  },
+  "closure": 2,
+  "loosened": {
+    "float_tolerance": null,
+    "ignore_key_order": false,
+    "messages": false,
+    "no_messages": false
+  },
+  "time_zone": {
+    "TZ": null
+  },
+  "locale": {
+    "LC_ALL": null,
+    "LC_CTYPE": null,
+    "LC_MESSAGES": null,
+    "LANG": null
+  },
+  "cases": 18,
+  "cases_hash": "0bc42646bced0d12",
+  "coverage": {
+    "lines": 17,
+    "reached": 16,
+    "files": [
+      {
+        "file": "app/core/pause_parser.py",
+        "lines": 17,
+        "reached": 16,
+        "missed": "26"
+      }
+    ]
+  },
+  "generated": 18,
+  "dropped": 0,
+  "inapplicable": 0,
+  "explored": [],
+  "sources": true,
+  "runtime": {
+    "program": "python.exe",
+    "version": "Python 3.12.10"
+  },
+  "invocation": {
+    "args": [
+      "record",
+      "rust/jimat_pause_parser",
+      "--from-tests",
+      "--",
+      "d:\\Hashfi\\Projects\\TOOLS-YOGA\\JIMAT\\app\\.venv\\Scripts\\python.exe",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests"
+    ],
+    "cwd": "../.."
+  }
+}
