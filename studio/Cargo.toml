@@ -6,3 +6,10 @@ resolver = "3"
 version = "4.7.0"
 edition = "2024"
 license = "MIT"
+
+[profile.release]
+opt-level = "s"
+lto = "thin"
+codegen-units = 1
+strip = "symbols"
+

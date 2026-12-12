@@ -254,11 +254,21 @@ pub fn find_binary(name: &str, project_root: Option<&Path>) -> Option<PathBuf> {
     }
 
     let mut local_candidates = Vec::new();
+    let mut push_bundle_dirs = |base: &Path| {
+        local_candidates.push(base.join("ffmpeg").join("bin").join(&exe_name));
+        local_candidates.push(base.join("tools").join("ffmpeg").join("bin").join(&exe_name));
+        local_candidates.push(base.join("ffmpeg").join(&exe_name));
+        local_candidates.push(base.join("tools").join(&exe_name));
+        local_candidates.push(base.join("bin").join(&exe_name));
+        local_candidates.push(base.join(&exe_name));
+    };
+    if let Ok(exe_path) = std::env::current_exe()
+        && let Some(exe_dir) = exe_path.parent()
+    {
+        push_bundle_dirs(exe_dir);
+    }
     if let Some(root) = project_root {
-        local_candidates.push(root.join("ffmpeg").join("bin").join(&exe_name));
-        local_candidates.push(root.join("ffmpeg").join(&exe_name));
-        local_candidates.push(root.join("bin").join(&exe_name));
-        local_candidates.push(root.join(&exe_name));
+        push_bundle_dirs(root);
         // imageio-ffmpeg bundled binary di .venv
         for venv_dir in [
             root.join("app").join(".venv"),

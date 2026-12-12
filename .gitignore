@@ -49,4 +49,5 @@ target/
 .jimat_glossary.json
 .jimat_crash.log
 jimat-studio.exe
+JIMAT-Studio-*.zip
 
