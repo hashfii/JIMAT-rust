@@ -28,7 +28,9 @@ use jimat_core::timestamp_engine::{
     TimestampSegment, ValidationResult, extract_from_script, renumber_segments, save_manifest,
     validate_segments,
 };
-use jimat_core::tts_bridge::{TtsBridge, TtsDraftParams, TtsVoxParams, VoiceBatchEvent};
+use jimat_core::tts_bridge::{
+    TtsBridge, TtsDraftParams, TtsVoxParams, VoiceBatchEvent, find_setup_script,
+};
 use jimat_core::video_cutter::{
     CutBatchSummary, CutOptions, CutPartState, CutProgress, CutSegmentPlan, EncoderProfile,
     GpuAdapterInfo, VideoInfo, build_cut_plan, cut_all_segments, detect_crop_box,
@@ -468,12 +470,42 @@ impl JimatStudioApp {
         self.cached_norm_key = key;
     }
 
+    pub fn refresh_tts_status(&mut self) {
+        let (ok, info) = self.tts_bridge.is_available();
+        self.tts_available = ok;
+        self.tts_info = info;
+    }
+
+    pub fn launch_voice_setup(&mut self, cx: &mut Context<Self>) {
+        if let Some(script) = find_setup_script(&self.project_root) {
+            match safe_open_path(&script) {
+                Ok(()) => {
+                    self.set_toast(
+                        format!(
+                            "Membuka {}... Setelah instalasi selesai, klik 'Cek Ulang'.",
+                            script.file_name().and_then(|s| s.to_str()).unwrap_or("Setup")
+                        ),
+                        false,
+                    );
+                }
+                Err(e) => self.set_toast(format!("Gagal membuka installer Voice AI: {e}"), true),
+            }
+        } else {
+            self.set_toast(
+                "Script Setup_Voice_AI.bat / Setup.bat tidak ditemukan di folder aplikasi.",
+                true,
+            );
+        }
+        cx.notify();
+    }
+
     pub fn switch_tab(&mut self, tab: TabId) {
         self.active_tab = tab;
         match tab {
             TabId::Timestamp => {}
             TabId::Video => self.rebuild_cut_plan_cache(),
             TabId::Voice => {
+                self.refresh_tts_status();
                 self.refresh_audio_exists_cache();
                 self.refresh_norm_preview_cache();
             }
@@ -688,6 +720,7 @@ impl JimatStudioApp {
         }
         self.rebuild_cut_plan_cache();
         self.refresh_audio_exists_cache();
+        self.refresh_tts_status();
         self.persist_settings(cx);
         self.spawn_hardware_probe(true);
         self.set_toast("Auto-scan 01_INPUT & deteksi hardware selesai.", false);
@@ -851,6 +884,7 @@ impl JimatStudioApp {
         if self.voice_running {
             return;
         }
+        self.refresh_tts_status();
         if !self.tts_available {
             self.set_toast(format!("Sidecar TTS belum tersedia: {}", self.tts_info), true);
             cx.notify();
@@ -986,6 +1020,7 @@ impl JimatStudioApp {
         if self.voice_running {
             return;
         }
+        self.refresh_tts_status();
         if !self.tts_available {
             self.set_toast(format!("Sidecar TTS belum tersedia: {}", self.tts_info), true);
             cx.notify();

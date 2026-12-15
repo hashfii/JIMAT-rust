@@ -1,19 +1,21 @@
 # JIMAT STUDIO — Rust Desktop Edition (v1.0.0 Stable)
 
-Aplikasi desktop Windows native (`.exe`) berbasis **Rust + [GPUI](https://gpui.rs/)** untuk alur produksi video recap & AI Voice Over hingga siap edit di **CapCut** — tanpa perlu menginstal Python untuk menjalankan GUI utama atau modul inti.
+Aplikasi desktop Windows native (`.exe`) berbasis **Rust + [GPUI](https://gpui.rs/)** untuk alur produksi video recap & AI Voice Over hingga siap edit di **CapCut** — dikompilasi dengan `+crt-static` sehingga bebas ketergantungan `VCRUNTIME140.dll` maupun Python pada GUI & modul inti.
 
 ### Fitur Unggulan v1.0.0
-- **Desktop App Native (`jimat-studio.exe`)**: Antarmuka GPUI GPU-accelerated, responsif, ringan (~21 MB), dan bebas ketergantungan `python3xx.dll`.
+- **Desktop App Native (`jimat-studio.exe`)**: Antarmuka GPUI GPU-accelerated, responsif, ringan (~15,8 MB), bebas ketergantungan `python3xx.dll` dan `VCRUNTIME140.dll` (tidak perlu install Visual C++ Redistributable).
 - **Deteksi Multi-GPU Otomatis (Zero-Config)**: Menggunakan Win32 DXGI + fallback WMI, uji benchmark encode nyata (`h264_nvenc`, `h264_amf`, `h264_qsv`, atau `libx264`), probe hardware decoder per-video (`cuda`, `d3d11va`, `dxva2`), auto-heal saat berpindah GPU/PC, dan fallback runtime 3-tahap.
 - **JIMAT 310 VIDEO & VOICE AI Multithreaded + Progress Realtime**: Pool paralel CPU/GPU hybrid dan worker AI TTS paralel lengkap dengan progress bar persentase realtime per part.
+- **1-Klik Setup AI Voice Over (`Setup_Voice_AI.bat`)**: Edisi portable sudah menyertakan FFmpeg 9.1, sidecar Python Voice AI (`app\engine\`), `Setup_Voice_AI.bat`, tombol **Install Voice AI (Setup)** + **Cek Ulang** di Tab 3, serta deteksi otomatis `app\.venv` hingga folder induk/sebelah.
 - **Siap Pakai & Aman**: Atomic file write (`MoveFileExW`), shell launch aman (`ShellExecuteW`), proteksi batas baca dokumen/audio, serta validasi filter/concat FFmpeg.
 
 ### Cara Menjalankan & Build dari Source
-- **Pengguna Akhir (Recommended)**: Unduh `jimat-studio.exe` dari halaman **GitHub Releases (`v1.0.0`)**, taruh di folder proyek JIMAT bersama `01_INPUT\`, lalu jalankan langsung `jimat-studio.exe` atau `START_JIMAT_RUST.bat`. *(FFmpeg diperlukan di `PATH` / `tools\ffmpeg\bin\`; sidecar Python hanya dibutuhkan bila memakai AI Voice Over VoxCPM2/Edge TTS).*
+- **Pengguna Akhir (Recommended)**: Unduh `JIMAT-Studio-v1.0.0-win64-portable.zip` dari **GitHub Releases (`v1.0.0`)**, ekstrak ke mana saja, lalu jalankan `jimat-studio.exe`. Tab 1, Tab 2 Video (dengan FFmpeg 9.1 bawaan), dan Tab 4 CapCut langsung berjalan tanpa setup. Untuk mengaktifkan **AI Voice Over (Tab 3)**, klik tombol **Install Voice AI (Setup)** di Tab 3 atau jalankan `Setup_Voice_AI.bat`.
 - **Build dari Source (Windows)**:
   ```powershell
-  cargo build --manifest-path studio/Cargo.toml --release -p jimat-gui
-  copy studio\target\release\jimat-studio.exe .\jimat-studio.exe
+  cd studio
+  cargo build --release -p jimat-gui
+  copy target\release\jimat-studio.exe ..\jimat-studio.exe
   ```
 
 ---

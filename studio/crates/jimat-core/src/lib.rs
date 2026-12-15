@@ -29,7 +29,9 @@ mod tests {
         TimestampSegment, auto_fix_segments, extract_from_script, format_manifest_txt,
         parse_manifest_txt, validate_segments,
     };
-    use crate::tts_bridge::recommended_voice_workers;
+    use crate::tts_bridge::{
+        find_python_exe, find_setup_script, find_worker_script, recommended_voice_workers,
+    };
     use crate::video_cutter::{
         EncoderProfile, GpuAdapterInfo, build_cut_plan, compute_310_chunks,
         compute_autofit_take_skip, detect_encoder_profile, escape_concat_path, find_ffmpeg,
@@ -547,5 +549,33 @@ mod tests {
                 }
             }
         }
+    }
+
+    #[test]
+    fn test_tts_venv_and_setup_discovery_across_subfolders() {
+        let tmp = std::env::temp_dir().join(format!("jimat_venv_disc_{}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&tmp);
+        let parent_jimat = tmp.join("JIMAT");
+        let sub_new = parent_jimat.join("NEW");
+        let py_exe = parent_jimat
+            .join("app")
+            .join(".venv")
+            .join("Scripts")
+            .join("python.exe");
+        let worker_py = parent_jimat.join("app").join("engine").join("tts_worker.py");
+        let setup_bat = sub_new.join("Setup_Voice_AI.bat");
+
+        std::fs::create_dir_all(py_exe.parent().unwrap()).unwrap();
+        std::fs::create_dir_all(worker_py.parent().unwrap()).unwrap();
+        std::fs::create_dir_all(&sub_new).unwrap();
+        std::fs::write(&py_exe, b"stub").unwrap();
+        std::fs::write(&worker_py, b"# stub").unwrap();
+        std::fs::write(&setup_bat, b"@echo off\r\n").unwrap();
+
+        assert_eq!(find_python_exe(&sub_new).as_deref(), Some(py_exe.as_path()));
+        assert_eq!(find_worker_script(&sub_new).as_deref(), Some(worker_py.as_path()));
+        assert_eq!(find_setup_script(&sub_new).as_deref(), Some(setup_bat.as_path()));
+
+        let _ = std::fs::remove_dir_all(&tmp);
     }
 }

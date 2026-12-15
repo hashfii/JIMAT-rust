@@ -1,0 +1,7 @@
+# JIMAT STUDIO Rust Desktop — Voice AI Sidecar Dependencies (Python 3.12 64-bit)
+# Hanya library untuk VoxCPM2 (AI Voice Clone) & Draft Edge TTS (tanpa PySide6/Qt).
+voxcpm>=2.0.3
+soundfile>=0.14.0
+numpy>=2.5.5,<3
+librosa>=1.0.1
+edge-tts>=7.4.2

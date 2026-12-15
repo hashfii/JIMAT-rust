@@ -203,16 +203,40 @@ impl JimatStudioApp {
                                         }),
                                     )),
                             )
-                            .child(badge(
-                                if self.tts_available {
-                                    "Python TTS Siap".to_string()
-                                } else {
-                                    "Python .venv Tidak Ditemukan".to_string()
-                                },
-                                if self.tts_available { theme::success() } else { theme::warning() },
-                                if self.tts_available { theme::success_bg() } else { theme::warning_bg() },
-                                if self.tts_available { theme::success_border() } else { theme::warning_border() },
-                            )),
+                            .child(
+                                div()
+                                    .flex()
+                                    .items_center()
+                                    .gap_1p5()
+                                    .child(badge(
+                                        if self.tts_available {
+                                            "Python TTS Siap".to_string()
+                                        } else {
+                                            "Python .venv Tidak Ditemukan".to_string()
+                                        },
+                                        if self.tts_available { theme::success() } else { theme::warning() },
+                                        if self.tts_available { theme::success_bg() } else { theme::warning_bg() },
+                                        if self.tts_available { theme::success_border() } else { theme::warning_border() },
+                                    ))
+                                    .children((!self.tts_available).then(|| {
+                                        button("vo-run-setup", "Install Voice AI (Setup)", BtnVariant::Primary, self.voice_running)
+                                            .on_click(cx.listener(|this, _, _, cx| {
+                                                this.launch_voice_setup(cx);
+                                            }))
+                                    }))
+                                    .child(
+                                        button("vo-recheck-tts", "Cek Ulang", BtnVariant::Secondary, self.voice_running)
+                                            .on_click(cx.listener(|this, _, _, cx| {
+                                                this.refresh_tts_status();
+                                                if this.tts_available {
+                                                    this.set_toast(format!("Python TTS siap: {}", this.tts_info), false);
+                                                } else {
+                                                    this.set_toast(this.tts_info.clone(), true);
+                                                }
+                                                cx.notify();
+                                            })),
+                                    ),
+                            ),
                     )
                     .child(
                         div()

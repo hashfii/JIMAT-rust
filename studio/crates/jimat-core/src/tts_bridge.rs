@@ -125,34 +125,68 @@ pub fn recommended_voice_workers(engine: &str, requested: usize, max_performance
     }
 }
 
+fn collect_search_roots(project_root: &Path) -> Vec<PathBuf> {
+    let mut roots: Vec<PathBuf> = Vec::new();
+    let mut push_unique = |p: PathBuf| {
+        if !roots.iter().any(|r| r == &p) {
+            roots.push(p);
+        }
+    };
+
+    if let Ok(exe_path) = std::env::current_exe()
+        && let Some(exe_dir) = exe_path.parent()
+    {
+        push_unique(exe_dir.to_path_buf());
+        for anc in exe_dir.ancestors().skip(1).take(2) {
+            push_unique(anc.to_path_buf());
+        }
+    }
+
+    push_unique(project_root.to_path_buf());
+    for anc in project_root.ancestors().skip(1).take(2) {
+        push_unique(anc.to_path_buf());
+    }
+    roots
+}
+
 pub fn find_python_exe(project_root: &Path) -> Option<PathBuf> {
-    let mut candidates = vec![
-        project_root.join("app").join(".venv").join("Scripts").join("python.exe"),
-        project_root.join(".venv").join("Scripts").join("python.exe"),
-    ];
-    if let Some(parent) = project_root.parent() {
+    let mut candidates = Vec::new();
+    for root in collect_search_roots(project_root) {
+        candidates.push(root.join("app").join(".venv").join("Scripts").join("python.exe"));
+        candidates.push(root.join(".venv").join("Scripts").join("python.exe"));
         candidates.push(
-            parent
-                .join("JIMAT")
+            root.join("JIMAT")
                 .join("app")
                 .join(".venv")
                 .join("Scripts")
                 .join("python.exe"),
         );
-        candidates.push(parent.join("JIMAT").join(".venv").join("Scripts").join("python.exe"));
+        candidates.push(root.join("JIMAT").join(".venv").join("Scripts").join("python.exe"));
     }
     candidates.into_iter().find(|cand| cand.is_file())
 }
 
 pub fn find_worker_script(project_root: &Path) -> Option<PathBuf> {
-    let local = project_root.join("app").join("engine").join("tts_worker.py");
-    if local.is_file() {
-        return Some(local);
-    }
-    if let Some(parent) = project_root.parent() {
-        let sib = parent.join("JIMAT").join("app").join("engine").join("tts_worker.py");
+    for root in collect_search_roots(project_root) {
+        let local = root.join("app").join("engine").join("tts_worker.py");
+        if local.is_file() {
+            return Some(local);
+        }
+        let sib = root.join("JIMAT").join("app").join("engine").join("tts_worker.py");
         if sib.is_file() {
             return Some(sib);
+        }
+    }
+    None
+}
+
+pub fn find_setup_script(project_root: &Path) -> Option<PathBuf> {
+    for root in collect_search_roots(project_root).into_iter().take(4) {
+        for name in ["Setup_Voice_AI.bat", "Setup.bat"] {
+            let cand = root.join(name);
+            if cand.is_file() {
+                return Some(cand);
+            }
         }
     }
     None
@@ -174,7 +208,7 @@ impl TtsBridge {
             (Some(p), Some(_)) => (true, p.to_string_lossy().to_string()),
             (None, _) => (
                 false,
-                "Python .venv tidak ditemukan (cari app/.venv/Scripts/python.exe)".to_string(),
+                "Python .venv tidak ditemukan — jalankan Setup_Voice_AI.bat di folder aplikasi".to_string(),
             ),
             (_, None) => (
                 false,
@@ -223,7 +257,7 @@ impl TtsBridge {
 
         if guard.is_none() {
             let py = find_python_exe(&self.project_root).ok_or_else(|| {
-                "Environment Python TTS (.venv) tidak ditemukan. Pastikan app/.venv sudah terpasang."
+                "Environment Python TTS (.venv) tidak ditemukan. Jalankan Setup_Voice_AI.bat (atau tombol Install Voice AI di Tab 3)."
                     .to_string()
             })?;
             let script = find_worker_script(&self.project_root)
@@ -241,6 +275,17 @@ impl TtsBridge {
                 .stdin(Stdio::piped())
                 .stdout(Stdio::piped())
                 .stderr(Stdio::null());
+            if let Some(ffmpeg_bin) = find_ffmpeg(Some(&self.project_root))
+                && let Some(ff_dir) = ffmpeg_bin.parent()
+            {
+                let mut paths = vec![ff_dir.to_path_buf()];
+                if let Some(existing) = std::env::var_os("PATH") {
+                    paths.extend(std::env::split_paths(&existing));
+                }
+                if let Ok(joined) = std::env::join_paths(paths) {
+                    cmd.env("PATH", joined);
+                }
+            }
             #[cfg(windows)]
             cmd.creation_flags(CREATE_NO_WINDOW);
 
